@@ -1,0 +1,6 @@
+name: MushroomLogger
+version: 1.0.0
+main: com.example.mushroomlogger.MushroomLoggerPlugin
+api-version: '1.21.11'
+description: Logs mushroom spread events to CSV for data collection.
+author: YUNG, Ho Yin ;)))
