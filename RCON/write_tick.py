@@ -8,7 +8,9 @@ from datetime import datetime
 from mcrcon import MCRcon
 
 # ===== 配置 =====
-CSV_DIR = r"D:\Mushroom\Server\plugins\MushroomLogger"
+# CSV_DIR = r"D:\Mushroom\Server\plugins\MushroomLogger" 
+# above CSV_DIR is for Edward's PC, below is for Chloe's PC, un-comment one and comment one depending on user
+CSV_DIR = r"C:\VS Code\Minecraft_Mushroom_Propagation_Modelling\Server\plugins\MushroomLogger"
 RCON_HOST = "localhost"
 RCON_PORT = 25575
 RCON_PASSWORD = "2310"   # 改成你的密码
