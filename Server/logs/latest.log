@@ -1,22 +1,22 @@
-[11:48:07] [ServerMain/INFO]: [bootstrap] Running Java 21 (Java HotSpot(TM) 64-Bit Server VM 21.0.12.1+1-LTS-4; Oracle Corporation null) on Windows 11 10.0 (amd64)
-[11:48:07] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) for Minecraft 1.21.11
-[11:48:10] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[11:48:11] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
-[11:48:11] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+[09:12:32] [ServerMain/INFO]: [bootstrap] Running Java 21 (Java HotSpot(TM) 64-Bit Server VM 21.0.12.1+1-LTS-4; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[09:12:32] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) for Minecraft 1.21.11
+[09:12:34] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[09:12:37] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[09:12:37] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
  - MushroomLogger (1.0.0)
-[11:48:26] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[11:48:30] [ServerMain/INFO]: Loaded 1470 recipes
-[11:48:30] [ServerMain/INFO]: Loaded 1584 advancements
-[11:48:30] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[11:48:31] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 708.7ms
-[11:48:33] [Server thread/INFO]: Starting minecraft server version 1.21.11
-[11:48:33] [Server thread/INFO]: Loading properties
-[11:48:33] [Server thread/INFO]: This server is running Paper version 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
-[11:48:33] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[11:48:33] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[11:48:33] [Server thread/INFO]: Using 4 threads for Netty based IO
-[11:48:35] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
-[11:48:35] [Server console handler/ERROR]: [TerminalConsole] Failed to read console input
+[09:12:58] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[09:13:13] [ServerMain/INFO]: Loaded 1470 recipes
+[09:13:13] [ServerMain/INFO]: Loaded 1584 advancements
+[09:13:13] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[09:13:14] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 1,079.1ms
+[09:13:17] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[09:13:17] [Server thread/INFO]: Loading properties
+[09:13:17] [Server thread/INFO]: This server is running Paper version 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[09:13:17] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[09:13:18] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[09:13:18] [Server thread/INFO]: Using 4 threads for Netty based IO
+[09:13:19] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
+[09:13:20] [Server console handler/ERROR]: [TerminalConsole] Failed to read console input
 java.io.IOException: The handle is invalid
 	at java.base/java.io.FileInputStream.readBytes(Native Method) ~[?:?]
 	at java.base/java.io.FileInputStream.read(FileInputStream.java:287) ~[?:?]
@@ -50,187 +50,316 @@ java.io.IOException: The handle is invalid
 		at java.base/java.io.BufferedReader.close(BufferedReader.java:621) ~[?:?]
 		at net.minecrell.terminalconsole.SimpleTerminalConsole.readCommands(SimpleTerminalConsole.java:183) ~[terminalconsoleappender-1.3.0.jar:?]
 		... 2 more
-[11:48:35] [Server thread/INFO]: Default game type: CREATIVE
-[11:48:35] [Server thread/INFO]: Generating keypair
-[11:48:35] [Server thread/INFO]: Starting Minecraft server on *:25565
-[11:48:35] [Server thread/INFO]: Paper: Using Java compression from Velocity.
-[11:48:35] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
-[11:48:36] [Server thread/INFO]: [MushroomLogger] Loading server plugin MushroomLogger v1.0.0
-[11:48:36] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[11:48:36] [Server thread/INFO]: Preparing level "world"
-[11:48:37] [Server thread/INFO]: Loading 1296 persistent chunks for world 'minecraft:overworld'...
-[11:48:37] [Server thread/INFO]: Preparing spawn area: 0%
-[11:48:38] [Server thread/INFO]: Preparing spawn area: 0%
-[11:48:38] [Server thread/INFO]: Preparing spawn area: 10%
-[11:48:39] [Server thread/INFO]: Preparing spawn area: 26%
-[11:48:39] [Server thread/INFO]: Preparing spawn area: 61%
-[11:48:40] [Server thread/INFO]: Prepared spawn area in 2450 ms
-[11:48:40] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
-[11:48:40] [Server thread/INFO]: Prepared spawn area in 1 ms
-[11:48:40] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
-[11:48:40] [Server thread/INFO]: Prepared spawn area in 0 ms
-[11:48:40] [Server thread/INFO]: Done preparing level "world" (3.834s)
-[11:48:40] [Server thread/INFO]: [MushroomLogger] Enabling MushroomLogger v1.0.0
-[11:48:40] [Server thread/INFO]: [MushroomLogger] CSV file created: C:\VS Code\Minecraft_Mushroom_Propagation_Modelling\Server\plugins\MushroomLogger\mushroom_spread_20261104_114840.csv
-[11:48:40] [Server thread/INFO]: [MushroomLogger] MushroomLogger enabled. Logging to CSV.
-[11:48:40] [Server thread/INFO]: [spark] Starting background profiler...
-[11:48:40] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
-[11:48:40] [Server thread/INFO]: Starting remote control listener
-[11:48:40] [Server thread/INFO]: Thread RCON Listener started
-[11:48:40] [Server thread/INFO]: RCON running on 0.0.0.0:25575
-[11:48:40] [Server thread/INFO]: Running delayed init tasks
-[11:48:40] [Server thread/INFO]: Done (35.850s)! For help, type "help"
-[11:48:41] [Paper Async Task Handler Thread - 1/WARN]: *************************************************************************************
-[11:48:41] [Paper Async Task Handler Thread - 1/WARN]: You are running the latest build for your Minecraft version (1.21.11)
-[11:48:41] [Paper Async Task Handler Thread - 1/WARN]: However, you are 6 release(s) behind the latest stable release (26.3)!
-[11:48:41] [Paper Async Task Handler Thread - 1/WARN]: It is recommended that you update as soon as possible
-[11:48:41] [Paper Async Task Handler Thread - 1/WARN]: https://papermc.io/downloads/paper
-[11:48:41] [Paper Async Task Handler Thread - 1/WARN]: *************************************************************************************
-[11:49:15] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:49:15] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:49:23] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 20 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 20 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 15 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 13 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 26 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 25 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 13 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 20 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 7 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 18 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 11 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 9 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 12 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 13 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 13 block(s)]
-[11:49:24] [Server thread/INFO]: [Rcon: Successfully filled 6 block(s)]
-[11:49:24] [RCON Client /127.0.0.1 #3/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:49:27] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:49:28] [RCON Client /127.0.0.1 #4/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:49:32] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:49:32] [RCON Client /127.0.0.1 #5/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:49:38] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 50]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 100]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 150]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 200]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 250]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 300]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 350]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 400]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 450]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 50]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 100]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 150]
-[11:49:39] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 200]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 250]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 300]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 350]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 400]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 450]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 50]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 100]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 150]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 200]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 250]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 300]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 350]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 400]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 450]
-[11:49:40] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 50]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 100]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 150]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 200]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 250]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 300]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 350]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 400]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 450]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 50]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 100]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 150]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 200]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 250]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 300]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 350]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 400]
-[11:49:41] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 450]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 50]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 100]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 150]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 200]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 250]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 300]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 350]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 400]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 450]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 50]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 100]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 150]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 200]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 250]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 300]
-[11:49:42] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 350]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 400]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 450]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 50]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 100]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 150]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 200]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 250]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 300]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 350]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 400]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 450]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 50]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 100]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 150]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 200]
-[11:49:43] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 250]
-[11:49:44] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 300]
-[11:49:44] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 350]
-[11:49:44] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 400]
-[11:49:44] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 450]
-[11:49:44] [RCON Client /127.0.0.1 #6/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:59:54] [User Authenticator #0/INFO]: UUID of player lmoyyc is b1876e65-a632-4c29-bc7f-8c9de1303ba1
-[11:59:56] [Server thread/INFO]: lmoyyc joined the game
-[11:59:56] [Server thread/INFO]: lmoyyc[/192.168.50.35:64902] logged in with entity id 1 at ([world]6.5, -60.0, -5.5)
-[12:04:10] [Server thread/INFO]: lmoyyc lost connection: Disconnected
-[12:04:10] [Server thread/INFO]: lmoyyc left the game
-[17:11:56] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:11:56] [RCON Client /127.0.0.1 #7/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:12:01] [Server thread/INFO]: Stopping server
-[17:12:01] [Server thread/INFO]: [MushroomLogger] Disabling MushroomLogger v1.0.0
-[17:12:01] [Server thread/INFO]: [MushroomLogger] MushroomLogger disabled. CSV closed.
-[17:12:01] [Server thread/INFO]: Saving players
-[17:12:02] [Server thread/INFO]: Saving worlds
-[17:12:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Saved 2 block chunks, 0 entity chunks, 0 poi chunks in world 'world' in 0.02s
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
-[17:12:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.00s
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
-[17:12:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0.00s
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
-[17:12:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
-[17:12:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[17:12:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[17:12:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[17:12:02] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[17:12:02] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
-[17:12:02] [Server thread/INFO]: All RegionFile I/O tasks to complete
-[17:12:02] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
-[17:12:02] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+[09:13:20] [Server thread/INFO]: Default game type: CREATIVE
+[09:13:20] [Server thread/INFO]: Generating keypair
+[09:13:20] [Server thread/INFO]: Starting Minecraft server on *:25565
+[09:13:20] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[09:13:20] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[09:13:20] [Server thread/INFO]: [MushroomLogger] Loading server plugin MushroomLogger v1.0.0
+[09:13:20] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[09:13:20] [Server thread/INFO]: Preparing level "world"
+[09:13:21] [Server thread/INFO]: Loading 1296 persistent chunks for world 'minecraft:overworld'...
+[09:13:21] [Server thread/INFO]: Preparing spawn area: 0%
+[09:13:22] [Server thread/INFO]: Preparing spawn area: 0%
+[09:13:22] [Server thread/INFO]: Preparing spawn area: 0%
+[09:13:23] [Server thread/INFO]: Preparing spawn area: 31%
+[09:13:23] [Server thread/INFO]: Preparing spawn area: 95%
+[09:13:23] [Server thread/INFO]: Prepared spawn area in 2014 ms
+[09:13:23] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[09:13:23] [Server thread/INFO]: Preparing spawn area: 100%
+[09:13:23] [Server thread/INFO]: Prepared spawn area in 1 ms
+[09:13:23] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[09:13:23] [Server thread/INFO]: Prepared spawn area in 1 ms
+[09:13:23] [Server thread/INFO]: Done preparing level "world" (3.098s)
+[09:13:23] [Server thread/INFO]: [MushroomLogger] Enabling MushroomLogger v1.0.0
+[09:13:23] [Server thread/INFO]: [MushroomLogger] CSV file created: C:\VS Code\Minecraft_Mushroom_Propagation_Modelling\Server\plugins\MushroomLogger\mushroom_spread_20261106_091323.csv
+[09:13:24] [Server thread/INFO]: [MushroomLogger] MushroomLogger enabled. Logging to CSV.
+[09:13:24] [Server thread/INFO]: [spark] Starting background profiler...
+[09:13:24] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[09:13:24] [Server thread/INFO]: Starting remote control listener
+[09:13:24] [Server thread/INFO]: Thread RCON Listener started
+[09:13:24] [Server thread/INFO]: RCON running on 0.0.0.0:25575
+[09:13:24] [Server thread/INFO]: Running delayed init tasks
+[09:13:24] [Server thread/INFO]: Done (54.490s)! For help, type "help"
+[09:13:25] [Paper Async Task Handler Thread - 1/WARN]: *************************************************************************************
+[09:13:25] [Paper Async Task Handler Thread - 1/WARN]: You are running the latest build for your Minecraft version (1.21.11)
+[09:13:25] [Paper Async Task Handler Thread - 1/WARN]: However, you are 6 release(s) behind the latest stable release (26.3)!
+[09:13:25] [Paper Async Task Handler Thread - 1/WARN]: It is recommended that you update as soon as possible
+[09:13:25] [Paper Async Task Handler Thread - 1/WARN]: https://papermc.io/downloads/paper
+[09:13:25] [Paper Async Task Handler Thread - 1/WARN]: *************************************************************************************
+[09:14:03] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[09:14:03] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[09:14:10] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 25 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 37 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 22 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 20 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 33 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 48 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 35 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 28 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 20 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 33 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 22 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 17 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 21 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 30 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 26 block(s)]
+[09:14:11] [Server thread/INFO]: [Rcon: Successfully filled 19 block(s)]
+[09:14:11] [RCON Client /127.0.0.1 #3/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[09:14:15] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[09:14:15] [RCON Client /127.0.0.1 #4/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[09:14:21] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[09:14:21] [RCON Client /127.0.0.1 #5/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[09:14:28] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[09:14:29] [RCON Client /127.0.0.1 #6/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[09:14:33] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 50]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 100]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 150]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 200]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 250]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 300]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 350]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 400]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 450]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 50]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 100]
+[09:14:34] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 150]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 200]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 250]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 300]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 350]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 400]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 450]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 50]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 100]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 150]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 200]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 250]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 300]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 350]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 400]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 450]
+[09:14:35] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 50]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 100]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 150]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 200]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 250]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 300]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 350]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 400]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 450]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 50]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 100]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 150]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 200]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 250]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 300]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 350]
+[09:14:36] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 400]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 450]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 50]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 100]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 150]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 200]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 250]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 300]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 350]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 400]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 450]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 50]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 100]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 150]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 200]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 250]
+[09:14:37] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 300]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 350]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 400]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 450]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 50]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 100]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 150]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 200]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 250]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 300]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 350]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 400]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 450]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 50]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 100]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 150]
+[09:14:38] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 200]
+[09:14:39] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 250]
+[09:14:39] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 300]
+[09:14:39] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 350]
+[09:14:39] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 400]
+[09:14:39] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 450]
+[09:14:39] [RCON Client /127.0.0.1 #7/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[09:42:26] [User Authenticator #0/INFO]: UUID of player lmoyyc is b1876e65-a632-4c29-bc7f-8c9de1303ba1
+[09:42:30] [Server thread/INFO]: lmoyyc joined the game
+[09:42:30] [Server thread/INFO]: lmoyyc[/10.89.233.114:33820] logged in with entity id 1 at ([world]6.926530549597969, -56.724260300914246, 10.855505038887847)
+[09:42:49] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[09:42:49] [Server thread/INFO]: [Rcon: Successfully filled 8 block(s)]
+[09:42:49] [Server thread/INFO]: [Rcon: Successfully filled 10 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 15 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 10 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 4 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 8 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 6 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 5 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 24 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 7 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 12 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 9 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 7 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 5 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 8 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 6 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 6 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 7 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 10 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 7 block(s)]
+[09:42:50] [Server thread/INFO]: [Rcon: Successfully filled 9 block(s)]
+[09:42:50] [RCON Client /127.0.0.1 #8/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[09:42:56] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[09:42:56] [RCON Client /127.0.0.1 #9/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[09:43:01] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 0]
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 50]
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 100]
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 150]
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 200]
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 250]
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 0]
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 50]
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 100]
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 150]
+[09:43:01] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 200]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 250]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 300]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 350]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 400]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 50, -60, 450]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 0]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 50]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 100]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 150]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 200]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 250]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 300]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 350]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 400]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 100, -60, 450]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 0]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 50]
+[09:43:02] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 100]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 150]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 200]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 250]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 300]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 350]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 400]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 150, -60, 450]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 0]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 50]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 100]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 150]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 200]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 250]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 300]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 350]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 400]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 200, -60, 450]
+[09:43:03] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 0]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 50]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 100]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 150]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 200]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 250]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 300]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 350]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 400]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 250, -60, 450]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 50]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 100]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 150]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 200]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 250]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 300]
+[09:43:04] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 350]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 400]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 300, -60, 450]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 50]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 100]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 150]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 200]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 250]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 300]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 350]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 400]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 350, -60, 450]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 50]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 100]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 150]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 200]
+[09:43:05] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 250]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 300]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 350]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 400]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 400, -60, 450]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 50]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 100]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 150]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 200]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 250]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 300]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 350]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 400]
+[09:43:06] [Server thread/INFO]: [Rcon: Changed the block at 450, -60, 450]
+[09:43:06] [RCON Client /127.0.0.1 #10/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[09:43:22] [Server thread/INFO]: lmoyyc lost connection: Disconnected
+[09:43:22] [Server thread/INFO]: lmoyyc left the game
+[10:13:54] [User Authenticator #1/INFO]: UUID of player lmoyyc is b1876e65-a632-4c29-bc7f-8c9de1303ba1
+[10:13:54] [Server thread/INFO]: lmoyyc joined the game
+[10:13:54] [Server thread/INFO]: lmoyyc[/10.89.233.114:56108] logged in with entity id 2 at ([world]6.926530549597969, -56.724260300914246, 10.855505038887847)
+[10:14:30] [Server thread/INFO]: lmoyyc was killed
+[10:14:30] [Server thread/INFO]: Killed lmoyyc
+[10:24:24] [Server thread/INFO]: lmoyyc lost connection: Disconnected
+[10:24:24] [Server thread/INFO]: lmoyyc left the game
+[11:35:42] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[11:35:43] [RCON Client /127.0.0.1 #11/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[11:35:52] [Server thread/INFO]: Stopping server
+[11:35:52] [Server thread/INFO]: [MushroomLogger] Disabling MushroomLogger v1.0.0
+[11:35:52] [Server thread/INFO]: [MushroomLogger] MushroomLogger disabled. CSV closed.
+[11:35:52] [Server thread/INFO]: Saving players
+[11:35:53] [Server thread/INFO]: Saving worlds
+[11:35:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Saved 1 block chunks, 0 entity chunks, 0 poi chunks in world 'world' in 0.02s
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[11:35:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.00s
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[11:35:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0.00s
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[11:35:53] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[11:35:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[11:35:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:35:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:35:53] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:35:53] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[11:35:53] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[11:35:53] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[11:35:53] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
