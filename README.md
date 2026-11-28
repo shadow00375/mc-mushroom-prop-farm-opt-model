@@ -43,10 +43,7 @@ At each simulation step:
 1. A mushroom is eligible to spread when its local 9×9 neighbourhood contains fewer than five mushrooms. The vertical dimension is fixed in the current same-level approximation.
 2. The per-mushroom attempt rate is approximated from the vanilla random-tick rule:
 
-   $
-   \lambda = \frac{\texttt{randomTickSpeed}\times 0.04}{4096}
-   \quad \text{attempts per tick},
-   $
+   $\lambda = \frac{\texttt{randomTickSpeed}\times 0.04}{4096}\quad \text{attempts per tick}$
 
    where 4096 is the number of blocks in a 16×16×16 chunk section.
 3. The next attempt is sampled from an exponential waiting-time distribution with rate $(N_\text{eligible}\lambda)$. An eligible source is then selected uniformly.
