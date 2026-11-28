@@ -9,6 +9,7 @@ A data-driven study of mushroom spread in Minecraft, combining a **stochastic sp
 - [Motivation](#motivation)
 - [Stochastic propagation model](#stochastic-propagation-model)
 - [Planting optimisation](#planting-optimisation)
+- [Validated result and RCON planting](#validated-result-and-rcon-planting)
 - [What We Do](#what-we-do)
 - [Running the notebook](#running-the-notebook)
 - [Scope and limitations](#scope-and-limitations)
@@ -67,6 +68,42 @@ Random Forest is not used for the optimisation task. Instead, `2310.ipynb` uses 
 - **Validation:** shortlisted designs are rerun on fresh seeds; the recommendation is based on this independent validation rather than on the optimisation samples alone.
 
 This is appropriate because each design evaluation is noisy and relatively expensive. The GP searches for a better planting policy; it does not try to predict an intrinsically random individual direction or displacement.
+
+---
+
+## Validated result and RCON planting
+
+With the default `31×31` farm, `50,000`-tick horizon, approximate random-tick rate, planting cost `1.0`, and risk aversion `0.05`, the fresh-seed validation selected **24 initial mushrooms at 6-block spacing**.
+
+| Quantity | Validated result |
+|---|---:|
+| Mean final mushroom count | **61.92** |
+| 95% Monte Carlo CI for the mean final count | **±1.02** |
+| Mean net new mushrooms (after subtracting the 24 planted) | **37.92** |
+| 10th–90th percentile final count | **54.9–68.0** |
+| Risk-adjusted objective | **13.659** |
+
+For comparison, the `(9 initial, 2-block spacing)` baseline remained at 9 mushrooms because its local density cap prevented spreading; its objective was `−9.000`. The recommended design therefore improved the objective by about **22.66 units** under this objective. This comparison primarily demonstrates the benefit of avoiding overcrowding, not a guaranteed real-server yield multiplier.
+
+Expected Improvement has a different role: it is the acquisition score that tells Bayesian optimisation which unevaluated design is most promising. A high value can reflect a high predicted objective, high uncertainty, or both. It is not a promised harvest increase. The best optimisation-sample score was `15.248` at `(21, 6)`, while independent fresh-seed validation preferred `(24, 6)` with `13.659`; using fresh seeds reduces winner's-curse bias from noisy simulations.
+
+The recommended layout uses simulation cells `x,z ∈ {3, 9, 15, 21, 27}` in a `5×5` grid, omitting `(27, 27)`, for 24 positions. The new [RCON/optimised.py](RCON/optimised.py) script maps simulation cell `(0, 0)` to world origin `(0, -60, 0)` by default and places red mushrooms at the resulting positions. It only places the initial layout; it does not guarantee the simulated harvest.
+
+Preview the 24 commands without connecting to the server:
+
+```powershell
+python RCON/optimised.py --dry-run
+```
+
+Install the RCON client and apply the layout to the running server:
+
+```powershell
+python -m pip install mcrcon
+$env:RCON_PASSWORD = "2310"  # replace with the server password
+python RCON/optimised.py
+```
+
+The script defaults to `setblock ... keep`, so it will not overwrite non-air blocks. Use `--replace` only when overwriting is intentional. `--origin-x`, `--origin-y`, and `--origin-z` can relocate the layout; `--mushroom brown` selects brown mushrooms. Ensure the target cells have suitable supporting blocks, light, and loaded chunks before running an experiment.
 
 ---
 
