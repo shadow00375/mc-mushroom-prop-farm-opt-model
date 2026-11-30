@@ -1,7 +1,7 @@
 """Plant the validated mushroom layout through Minecraft RCON.
 
 The defaults reproduce the notebook's validated recommendation:
-24 initial red mushrooms, 6-block spacing, on a 31x31 same-level farm.
+31 initial red mushrooms, 6-block spacing, on a 31x31 same-level farm.
 Simulation cell (0, 0) maps to world origin (0, -60, 0) by default.
 
 Examples (run from the project root):
@@ -22,7 +22,7 @@ import os
 import time
 
 
-RECOMMENDED_COUNT = 24
+RECOMMENDED_COUNT = 31
 RECOMMENDED_SPACING = 6
 FARM_WIDTH = 31
 FARM_DEPTH = 31
@@ -38,8 +38,9 @@ def make_initial_layout(
     """Return the same centred compact grid used by the notebook.
 
     Coordinates are simulation (x, z) cells. For non-square counts, slots
-    closest to the centre are filled first. For the default 24-count layout,
-    this fills a 5x5 grid except the outer (27, 27) cell.
+    closest to the centre are filled first. For the default 31-count layout,
+    this fills a 6x6 grid except (0, 0), (30, 0), (0, 30), (24, 30),
+    and (30, 30).
     """
     n_initial, spacing = int(n_initial), int(spacing)
     if n_initial < 1 or spacing < 1:
@@ -111,7 +112,7 @@ def forceload_command(
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
-            "Plant the validated 24-mushroom, 6-block-spacing layout via RCON. "
+            "Plant the validated 31-mushroom, 6-block-spacing layout via RCON. "
             "Set RCON_PASSWORD before connecting; use --dry-run to preview."
         )
     )
