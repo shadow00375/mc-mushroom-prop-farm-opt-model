@@ -86,7 +86,7 @@ Expected Improvement has a different role: it is the acquisition score that tell
 
 The recommended layout uses simulation cells `x,z ∈ {0, 6, 12, 18, 24, 30}` in a `6×6` grid, omitting `(0, 0)`, `(30, 0)`, `(0, 30)`, `(24, 30)`, and `(30, 30)`, for 31 positions. The [RCON/optimised.py](RCON/optimised.py) script maps simulation cell `(0, 0)` to world origin `(0, -60, 0)` by default and places red mushrooms at the resulting positions. It only places the initial layout; it does not guarantee the simulated harvest.
 
-Preview the 31 commands without connecting to the server:
+Preview the complete 33-command workflow—one status check, one chunk-loading command, and 31 placements—without connecting to the server:
 
 ```powershell
 python RCON/optimised.py --dry-run
@@ -100,7 +100,9 @@ $env:RCON_PASSWORD = "2310"  # replace with the server password
 python RCON/optimised.py
 ```
 
-The script defaults to `setblock ... keep`, so it will not overwrite non-air blocks. Use `--replace` only when overwriting is intentional. `--origin-x`, `--origin-y`, and `--origin-z` can relocate the layout; `--mushroom brown` selects brown mushrooms. Ensure the target cells have suitable supporting blocks, light, and loaded chunks before running an experiment.
+Live execution runs `list` to check the server, forceloads the complete planting rectangle, and then places the mushrooms. The chunks remain loaded until the forceload is removed; use `--no-forceload` only when the farm is already loaded. The script does not clear existing blocks automatically.
+
+The script defaults to `setblock ... keep`, so it will not overwrite non-air blocks. Use `--replace` only when overwriting is intentional. `--origin-x`, `--origin-y`, and `--origin-z` can relocate the layout; `--mushroom brown` selects brown mushrooms. Ensure the target cells have suitable supporting blocks and light before running an experiment.
 
 ---
 

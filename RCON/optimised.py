@@ -9,9 +9,11 @@ Examples (run from the project root):
     $env:RCON_PASSWORD = "your-password"  # PowerShell
     python RCON/optimised.py
 
-No network connection is made for --dry-run. The default setblock mode is
-"keep", which only places a mushroom in an air block. Use --replace only
-when overwriting existing blocks is intentional.
+Live execution checks the server with "list", forceloads the complete
+planting rectangle, and then places the mushrooms. Use --no-forceload to skip
+the persistent chunk-loading step. No network connection is made for --dry-run.
+The default setblock mode is "keep", which only places a mushroom in an air
+block. Use --replace only when overwriting existing blocks is intentional.
 """
 
 from __future__ import annotations
@@ -163,9 +165,17 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--forceload",
+        dest="forceload",
         action="store_true",
-        help="forceload the planting rectangle; it remains loaded until removed",
+        help="forceload the planting rectangle before planting (default)",
     )
+    parser.add_argument(
+        "--no-forceload",
+        dest="forceload",
+        action="store_false",
+        help="skip chunk loading when the farm is already loaded",
+    )
+    parser.set_defaults(forceload=True)
     parser.add_argument(
         "--delay",
         type=float,
@@ -188,12 +198,13 @@ def main() -> int:
     layout = make_initial_layout()
     origin = (args.origin_x, args.origin_y, args.origin_z)
     positions = world_positions(layout, origin)
-    commands = [
+    commands = ["list"]
+    if args.forceload:
+        commands.append(forceload_command(positions, args.dimension))
+    commands.extend(
         setblock_command(position, args.mushroom, args.dimension, args.replace)
         for position in positions
-    ]
-    if args.forceload:
-        commands.insert(0, forceload_command(positions, args.dimension))
+    )
 
     print(
         f"Layout: {len(layout)} {args.mushroom} mushrooms, "
