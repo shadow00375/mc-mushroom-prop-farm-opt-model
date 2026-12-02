@@ -70,23 +70,23 @@ This is appropriate because each design evaluation is noisy and relatively expen
 
 ## Validated result and RCON planting
 
-With the default `31×31` farm, `50,000`-tick horizon, approximate random-tick rate, planting cost `1.0`, and risk aversion `0.05`, the fresh-seed validation selected **24 initial mushrooms at 6-block spacing**.
+With the default `31×31` farm, `50,000`-tick horizon, approximate random-tick rate, planting cost `1.0`, and risk aversion `0.05`, the fresh-seed validation selected **31 initial mushrooms at 6-block spacing**.
 
 | Quantity | Validated result |
 |---|---:|
-| Mean final mushroom count | **61.92** |
-| 95% Monte Carlo CI for the mean final count | **±1.02** |
-| Mean net new mushrooms (after subtracting the 24 planted) | **37.92** |
-| 10th–90th percentile final count | **54.9–68.0** |
-| Risk-adjusted objective | **13.659** |
+| Mean final mushroom count | **75.72** |
+| 95% Monte Carlo CI for the mean final count | **±1.08** |
+| Mean net new mushrooms (after subtracting the 31 planted) | **44.72** |
+| 10th–90th percentile final count | **68–82** |
+| Risk-adjusted objective | **13.445** |
 
-For comparison, the `(9 initial, 2-block spacing)` baseline remained at 9 mushrooms because its local density cap prevented spreading; its objective was `−9.000`. The recommended design therefore improved the objective by about **22.66 units** under this objective. This comparison primarily demonstrates the benefit of avoiding overcrowding, not a guaranteed real-server yield multiplier.
+For comparison, the `(9 initial, 2-block spacing)` baseline remained at 9 mushrooms because its local density cap prevented spreading; its objective was `−9.000`. The recommended design therefore improved the objective by about **22.44 units** under this objective. This comparison primarily demonstrates the benefit of avoiding overcrowding, not a guaranteed real-server yield multiplier.
 
-Expected Improvement has a different role: it is the acquisition score that tells Bayesian optimisation which unevaluated design is most promising. A high value can reflect a high predicted objective, high uncertainty, or both. It is not a promised harvest increase. The best optimisation-sample score was `15.248` at `(21, 6)`, while independent fresh-seed validation preferred `(24, 6)` with `13.659`; using fresh seeds reduces winner's-curse bias from noisy simulations.
+Expected Improvement has a different role: it is the acquisition score that tells Bayesian optimisation which unevaluated design is most promising. A high value can reflect a high predicted objective, high uncertainty, or both. It is not a promised harvest increase. The best optimisation-sample score was `12.423` at `(29, 6)`, while independent fresh-seed validation preferred `(31, 6)` with `13.445`; using fresh seeds reduces winner's-curse bias from noisy simulations.
 
-The recommended layout uses simulation cells `x,z ∈ {3, 9, 15, 21, 27}` in a `5×5` grid, omitting `(27, 27)`, for 24 positions. The new [RCON/optimised.py](RCON/optimised.py) script maps simulation cell `(0, 0)` to world origin `(0, -60, 0)` by default and places red mushrooms at the resulting positions. It only places the initial layout; it does not guarantee the simulated harvest.
+The recommended layout uses simulation cells `x,z ∈ {0, 6, 12, 18, 24, 30}` in a `6×6` grid, omitting `(0, 0)`, `(30, 0)`, `(0, 30)`, `(24, 30)`, and `(30, 30)`, for 31 positions. The [RCON/optimised.py](RCON/optimised.py) script maps simulation cell `(0, 0)` to world origin `(0, -60, 0)` by default and places red mushrooms at the resulting positions. It only places the initial layout; it does not guarantee the simulated harvest.
 
-Preview the 24 commands without connecting to the server:
+Preview the complete 33-command workflow—one status check, one chunk-loading command, and 31 placements—without connecting to the server:
 
 ```powershell
 python RCON/optimised.py --dry-run
@@ -100,7 +100,9 @@ $env:RCON_PASSWORD = "2310"  # replace with the server password
 python RCON/optimised.py
 ```
 
-The script defaults to `setblock ... keep`, so it will not overwrite non-air blocks. Use `--replace` only when overwriting is intentional. `--origin-x`, `--origin-y`, and `--origin-z` can relocate the layout; `--mushroom brown` selects brown mushrooms. Ensure the target cells have suitable supporting blocks, light, and loaded chunks before running an experiment.
+Live execution runs `list` to check the server, forceloads the complete planting rectangle, and then places the mushrooms. The chunks remain loaded until the forceload is removed; use `--no-forceload` only when the farm is already loaded. The script does not clear existing blocks automatically.
+
+The script defaults to `setblock ... keep`, so it will not overwrite non-air blocks. Use `--replace` only when overwriting is intentional. `--origin-x`, `--origin-y`, and `--origin-z` can relocate the layout; `--mushroom brown` selects brown mushrooms. Ensure the target cells have suitable supporting blocks and light before running an experiment.
 
 ---
 
