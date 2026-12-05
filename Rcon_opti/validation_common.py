@@ -50,7 +50,10 @@ def parse_gametime(response: str) -> int:
 
 
 def parse_fill_count(response: str) -> int:
-    match = re.search(r"filled\s+(\d+)\s+block", response or "", re.IGNORECASE)
+    response = response or ""
+    if re.search(r"\bno blocks were filled\b", response, re.IGNORECASE):
+        return 0
+    match = re.search(r"filled\s+(\d+)\s+block", response, re.IGNORECASE)
     if not match:
         raise ValueError(f"Could not parse fill count from: {response!r}")
     return int(match.group(1))

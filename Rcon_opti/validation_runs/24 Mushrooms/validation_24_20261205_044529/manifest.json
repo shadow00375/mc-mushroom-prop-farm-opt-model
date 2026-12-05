@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "run_id": "validation_24_20261205_044529",
+  "status": "completed",
+  "count": 24,
+  "initial_count": 24,
+  "spacing": 6,
+  "mushroom": "red",
+  "horizon_ticks": 50000,
+  "origin": [
+    0,
+    -60,
+    0
+  ],
+  "farm_size": 31,
+  "farm_bounds_xz": [
+    0,
+    30,
+    0,
+    30
+  ],
+  "dimension": "minecraft:overworld",
+  "random_tick_speed": 3,
+  "start_utc": "2026-12-05T04:45:31.255577Z",
+  "start_gametime": 10132452,
+  "target_gametime": 10182452,
+  "logger_csv": "C:\\VS Code\\Minecraft_Mushroom_Propagation_Modelling\\Server\\plugins\\MushroomLogger\\mushroom_spread_20261205_104922.csv",
+  "initial_positions": [
+    [
+      15,
+      -60,
+      15
+    ],
+    [
+      15,
+      -60,
+      9
+    ],
+    [
+      9,
+      -60,
+      15
+    ],
+    [
+      21,
+      -60,
+      15
+    ],
+    [
+      15,
+      -60,
+      21
+    ],
+    [
+      9,
+      -60,
+      9
+    ],
+    [
+      21,
+      -60,
+      9
+    ],
+    [
+      9,
+      -60,
+      21
+    ],
+    [
+      21,
+      -60,
+      21
+    ],
+    [
+      15,
+      -60,
+      3
+    ],
+    [
+      3,
+      -60,
+      15
+    ],
+    [
+      27,
+      -60,
+      15
+    ],
+    [
+      15,
+      -60,
+      27
+    ],
+    [
+      9,
+      -60,
+      3
+    ],
+    [
+      21,
+      -60,
+      3
+    ],
+    [
+      3,
+      -60,
+      9
+    ],
+    [
+      27,
+      -60,
+      9
+    ],
+    [
+      3,
+      -60,
+      21
+    ],
+    [
+      27,
+      -60,
+      21
+    ],
+    [
+      9,
+      -60,
+      27
+    ],
+    [
+      21,
+      -60,
+      27
+    ],
+    [
+      3,
+      -60,
+      3
+    ],
+    [
+      27,
+      -60,
+      3
+    ],
+    [
+      3,
+      -60,
+      27
+    ]
+  ],
+  "residual_mushrooms_removed": {
+    "red": 0,
+    "brown": 0
+  },
+  "planting_responses": [
+    {
+      "position": [
+        15,
+        -60,
+        15
+      ],
+      "response": "Changed the block at 15, -60, 15"
+    },
+    {
+      "position": [
+        15,
+        -60,
+        9
+      ],
+      "response": "Changed the block at 15, -60, 9"
+    },
+    {
+      "position": [
+        9,
+        -60,
+        15
+      ],
+      "response": "Changed the block at 9, -60, 15"
+    },
+    {
+      "position": [
+        21,
+        -60,
+        15
+      ],
+      "response": "Changed the block at 21, -60, 15"
+    },
+    {
+      "position": [
+        15,
+        -60,
+        21
+      ],
+      "response": "Changed the block at 15, -60, 21"
+    },
+    {
+      "position": [
+        9,
+        -60,
+        9
+      ],
+      "response": "Changed the block at 9, -60, 9"
+    },
+    {
+      "position": [
+        21,
+        -60,
+        9
+      ],
+      "response": "Changed the block at 21, -60, 9"
+    },
+    {
+      "position": [
+        9,
+        -60,
+        21
+      ],
+      "response": "Changed the block at 9, -60, 21"
+    },
+    {
+      "position": [
+        21,
+        -60,
+        21
+      ],
+      "response": "Changed the block at 21, -60, 21"
+    },
+    {
+      "position": [
+        15,
+        -60,
+        3
+      ],
+      "response": "Changed the block at 15, -60, 3"
+    },
+    {
+      "position": [
+        3,
+        -60,
+        15
+      ],
+      "response": "Changed the block at 3, -60, 15"
+    },
+    {
+      "position": [
+        27,
+        -60,
+        15
+      ],
+      "response": "Changed the block at 27, -60, 15"
+    },
+    {
+      "position": [
+        15,
+        -60,
+        27
+      ],
+      "response": "Changed the block at 15, -60, 27"
+    },
+    {
+      "position": [
+        9,
+        -60,
+        3
+      ],
+      "response": "Changed the block at 9, -60, 3"
+    },
+    {
+      "position": [
+        21,
+        -60,
+        3
+      ],
+      "response": "Changed the block at 21, -60, 3"
+    },
+    {
+      "position": [
+        3,
+        -60,
+        9
+      ],
+      "response": "Changed the block at 3, -60, 9"
+    },
+    {
+      "position": [
+        27,
+        -60,
+        9
+      ],
+      "response": "Changed the block at 27, -60, 9"
+    },
+    {
+      "position": [
+        3,
+        -60,
+        21
+      ],
+      "response": "Changed the block at 3, -60, 21"
+    },
+    {
+      "position": [
+        27,
+        -60,
+        21
+      ],
+      "response": "Changed the block at 27, -60, 21"
+    },
+    {
+      "position": [
+        9,
+        -60,
+        27
+      ],
+      "response": "Changed the block at 9, -60, 27"
+    },
+    {
+      "position": [
+        21,
+        -60,
+        27
+      ],
+      "response": "Changed the block at 21, -60, 27"
+    },
+    {
+      "position": [
+        3,
+        -60,
+        3
+      ],
+      "response": "Changed the block at 3, -60, 3"
+    },
+    {
+      "position": [
+        27,
+        -60,
+        3
+      ],
+      "response": "Changed the block at 27, -60, 3"
+    },
+    {
+      "position": [
+        3,
+        -60,
+        27
+      ],
+      "response": "Changed the block at 3, -60, 27"
+    }
+  ],
+  "end_utc": "2026-12-05T05:27:11.266142Z",
+  "end_gametime": 10182453,
+  "elapsed_gametime": 50001,
+  "overshoot_ticks": 1,
+  "final_count": 44,
+  "observed_new": 20,
+  "unexpected_other_mushrooms_removed": 0,
+  "count_source": "RCON fill ... air replace <mushroom> inside the bounded farm",
+  "count_response": "Successfully filled 44 block(s)",
+  "forceload_removed": true,
+  "logging": {
+    "status": "exported; RCON final block count remains authoritative because the plugin flushes periodically",
+    "logged_events": 20,
+    "logged_unique_targets": 20,
+    "events_csv": "C:\\VS Code\\Minecraft_Mushroom_Propagation_Modelling\\Rcon_opti\\validation_runs\\validation_24_20261205_044529\\events.csv",
+    "average_tps_between_anchors": 20.00031547866679
+  }
+}
