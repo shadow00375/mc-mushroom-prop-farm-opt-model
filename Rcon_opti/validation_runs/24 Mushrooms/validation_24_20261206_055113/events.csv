@@ -1,0 +1,14 @@
+run_id,timestamp,world,randomTickSpeed,srcX,srcY,srcZ,tgtX,tgtY,tgtZ,type,lightLevel,nearbyMushrooms,est_tick,tps_used,tick_estimation
+20261206_112826,2026-12-06T05:51:46.655Z,world,3,15,-60,9,16,-60,6,RED_MUSHROOM,15,2,10650860,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T05:53:12.107Z,world,3,21,-60,9,22,-60,8,RED_MUSHROOM,15,1,10651450,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:22:13.137Z,world,3,21,-60,15,20,-60,17,RED_MUSHROOM,15,2,10688325,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:25:18.636Z,world,3,21,-60,27,22,-60,25,RED_MUSHROOM,15,2,10689605,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:25:21.985Z,world,3,22,-60,25,20,-60,25,RED_MUSHROOM,15,3,10689628,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:32:25.637Z,world,3,15,-60,9,14,-60,7,RED_MUSHROOM,15,3,10692553,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:34:05.886Z,world,3,15,-60,27,16,-60,24,RED_MUSHROOM,15,3,10693245,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:36:27.436Z,world,3,27,-60,15,26,-60,15,RED_MUSHROOM,15,1,10694223,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:40:19.336Z,world,3,9,-60,27,9,-60,26,RED_MUSHROOM,15,1,10695824,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:42:28.336Z,world,3,9,-60,15,8,-60,13,RED_MUSHROOM,15,2,10696714,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:42:52.887Z,world,3,9,-60,3,9,-60,2,RED_MUSHROOM,15,1,10696884,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:51:03.687Z,world,3,21,-60,3,19,-60,1,RED_MUSHROOM,15,2,10700272,6.904090,linear_between_actual_rcon_gametime_anchors
+20261206_112826,2026-12-06T07:51:40.887Z,world,3,16,-60,24,16,-60,22,RED_MUSHROOM,15,3,10700529,6.904090,linear_between_actual_rcon_gametime_anchors
