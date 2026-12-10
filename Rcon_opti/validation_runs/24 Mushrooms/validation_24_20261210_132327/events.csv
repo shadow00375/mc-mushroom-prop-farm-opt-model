@@ -1,0 +1,16 @@
+run_id,timestamp,world,randomTickSpeed,srcX,srcY,srcZ,tgtX,tgtY,tgtZ,type,lightLevel,nearbyMushrooms,est_tick,tps_used,tick_estimation
+20261210_170625,2026-12-10T13:23:52.404Z,world,3,21,-60,27,23,-60,25,RED_MUSHROOM,15,3,12266735,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:33:31.641Z,world,3,9,-60,3,8,-60,3,RED_MUSHROOM,15,1,12278320,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:36:08.493Z,world,3,9,-60,9,8,-60,11,RED_MUSHROOM,15,2,12281457,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:40:28.806Z,world,3,9,-60,15,13,-60,15,RED_MUSHROOM,15,2,12286664,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:44:20.002Z,world,3,21,-60,21,20,-60,20,RED_MUSHROOM,15,1,12291288,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:46:29.555Z,world,3,15,-60,3,12,-60,2,RED_MUSHROOM,15,3,12293879,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:48:32.344Z,world,3,15,-60,3,15,-60,1,RED_MUSHROOM,15,2,12296335,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:49:47.599Z,world,3,9,-60,27,8,-60,28,RED_MUSHROOM,15,1,12297840,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:49:58.603Z,world,3,9,-60,3,11,-60,4,RED_MUSHROOM,15,5,12298060,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:52:49.704Z,world,3,3,-60,9,3,-60,7,RED_MUSHROOM,15,2,12301482,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:53:56.844Z,world,3,15,-60,9,14,-60,11,RED_MUSHROOM,15,3,12302825,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:56:09.255Z,world,3,21,-60,27,21,-60,26,RED_MUSHROOM,15,2,12305473,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T13:56:24.801Z,world,3,8,-60,11,8,-60,13,RED_MUSHROOM,15,3,12305784,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T14:00:24.843Z,world,3,3,-60,9,4,-60,10,RED_MUSHROOM,15,4,12310585,20.000243,linear_between_actual_rcon_gametime_anchors
+20261210_170625,2026-12-10T14:01:48.949Z,world,3,21,-60,15,20,-60,15,RED_MUSHROOM,15,1,12312267,20.000243,linear_between_actual_rcon_gametime_anchors

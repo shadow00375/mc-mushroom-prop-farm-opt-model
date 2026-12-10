@@ -1,22 +1,22 @@
-[11:43:19] [ServerMain/INFO]: [bootstrap] Running Java 21 (Java HotSpot(TM) 64-Bit Server VM 21.0.12.1+1-LTS-4; Oracle Corporation null) on Windows 11 10.0 (amd64)
-[11:43:19] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) for Minecraft 1.21.11
-[11:43:24] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[11:43:26] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
-[11:43:26] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+[17:05:41] [ServerMain/INFO]: [bootstrap] Running Java 21 (Java HotSpot(TM) 64-Bit Server VM 21.0.12.1+1-LTS-4; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[17:05:41] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) for Minecraft 1.21.11
+[17:05:43] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[17:05:44] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[17:05:44] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
  - MushroomLogger (1.0.0)
-[11:43:43] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[11:43:49] [ServerMain/INFO]: Loaded 1470 recipes
-[11:43:49] [ServerMain/INFO]: Loaded 1584 advancements
-[11:43:49] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[11:43:50] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 961.0ms
-[11:43:52] [Server thread/INFO]: Starting minecraft server version 1.21.11
-[11:43:52] [Server thread/INFO]: Loading properties
-[11:43:52] [Server thread/INFO]: This server is running Paper version 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
-[11:43:52] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[11:43:52] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[11:43:52] [Server thread/INFO]: Using 4 threads for Netty based IO
-[11:43:54] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
-[11:43:55] [Server console handler/ERROR]: [TerminalConsole] Failed to read console input
+[17:06:04] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[17:06:14] [ServerMain/INFO]: Loaded 1470 recipes
+[17:06:14] [ServerMain/INFO]: Loaded 1584 advancements
+[17:06:14] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[17:06:15] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 1,064.6ms
+[17:06:17] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[17:06:17] [Server thread/INFO]: Loading properties
+[17:06:18] [Server thread/INFO]: This server is running Paper version 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[17:06:18] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[17:06:18] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[17:06:18] [Server thread/INFO]: Using 4 threads for Netty based IO
+[17:06:20] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
+[17:06:21] [Server console handler/ERROR]: [TerminalConsole] Failed to read console input
 java.io.IOException: The handle is invalid
 	at java.base/java.io.FileInputStream.readBytes(Native Method) ~[?:?]
 	at java.base/java.io.FileInputStream.read(FileInputStream.java:287) ~[?:?]
@@ -50,1059 +50,186 @@ java.io.IOException: The handle is invalid
 		at java.base/java.io.BufferedReader.close(BufferedReader.java:621) ~[?:?]
 		at net.minecrell.terminalconsole.SimpleTerminalConsole.readCommands(SimpleTerminalConsole.java:183) ~[terminalconsoleappender-1.3.0.jar:?]
 		... 2 more
-[11:43:55] [Server thread/INFO]: Default game type: CREATIVE
-[11:43:55] [Server thread/INFO]: Generating keypair
-[11:43:55] [Server thread/INFO]: Starting Minecraft server on *:25565
-[11:43:55] [Server thread/INFO]: Paper: Using Java compression from Velocity.
-[11:43:55] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
-[11:43:56] [Server thread/INFO]: [MushroomLogger] Loading server plugin MushroomLogger v1.0.0
-[11:43:56] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[11:43:56] [Server thread/INFO]: Preparing level "world"
-[11:43:57] [Server thread/INFO]: Loading 1292 persistent chunks for world 'minecraft:overworld'...
-[11:43:57] [Server thread/INFO]: Preparing spawn area: 0%
-[11:43:57] [Server thread/INFO]: Preparing spawn area: 0%
-[11:43:58] [Server thread/INFO]: Preparing spawn area: 0%
-[11:43:59] [Server thread/INFO]: Preparing spawn area: 13%
-[11:43:59] [Server thread/INFO]: Preparing spawn area: 30%
-[11:43:59] [Server thread/INFO]: Preparing spawn area: 54%
-[11:44:00] [Server thread/INFO]: Preparing spawn area: 99%
-[11:44:00] [Server thread/INFO]: Prepared spawn area in 3014 ms
-[11:44:00] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
-[11:44:00] [Server thread/INFO]: Prepared spawn area in 1 ms
-[11:44:00] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
-[11:44:00] [Server thread/INFO]: Preparing spawn area: 100%
-[11:44:00] [Server thread/INFO]: Prepared spawn area in 1 ms
-[11:44:00] [Server thread/INFO]: Done preparing level "world" (4.341s)
-[11:44:00] [Server thread/INFO]: [MushroomLogger] Enabling MushroomLogger v1.0.0
-[11:44:00] [Server thread/INFO]: [MushroomLogger] CSV file created: C:\VS Code\Minecraft_Mushroom_Propagation_Modelling\Server\plugins\MushroomLogger\mushroom_spread_20261208_114400.csv
-[11:44:00] [Server thread/INFO]: [MushroomLogger] MushroomLogger enabled. Logging to CSV.
-[11:44:01] [Server thread/INFO]: [spark] Starting background profiler...
-[11:44:01] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
-[11:44:01] [Server thread/INFO]: Starting remote control listener
-[11:44:01] [Server thread/INFO]: Thread RCON Listener started
-[11:44:01] [Server thread/INFO]: RCON running on 0.0.0.0:25575
-[11:44:01] [Server thread/INFO]: Running delayed init tasks
-[11:44:01] [Server thread/INFO]: Done (44.262s)! For help, type "help"
-[11:44:01] [Paper Async Task Handler Thread - 1/WARN]: *************************************************************************************
-[11:44:01] [Paper Async Task Handler Thread - 1/WARN]: You are running the latest build for your Minecraft version (1.21.11)
-[11:44:01] [Paper Async Task Handler Thread - 1/WARN]: However, you are 6 release(s) behind the latest stable release (26.3)!
-[11:44:01] [Paper Async Task Handler Thread - 1/WARN]: It is recommended that you update as soon as possible
-[11:44:01] [Paper Async Task Handler Thread - 1/WARN]: https://papermc.io/downloads/paper
-[11:44:01] [Paper Async Task Handler Thread - 1/WARN]: *************************************************************************************
-[11:44:39] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:44:39] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:45:00] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:45:00] [RCON Client /127.0.0.1 #3/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:45:03] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:45:03] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[11:45:03] [RCON Client /127.0.0.1 #4/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:45:04] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:45:04] [RCON Client /127.0.0.1 #5/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:45:13] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 12]
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 12]
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 18]
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 18]
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 6]
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 6]
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 12]
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 12]
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 18]
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 18]
-[11:45:14] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 24]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 24]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 6]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 6]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 24]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 24]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 0]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 0]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 12]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 12]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 18]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 18]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 30]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 30]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 0]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 0]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 6]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 6]
-[11:45:15] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 24]
-[11:45:16] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 24]
-[11:45:16] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 30]
-[11:45:16] [RCON Client /127.0.0.1 #6/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:45:33] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[12:26:56] [Server thread/INFO]: [Rcon: Successfully filled 54 block(s)]
-[12:26:56] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[12:26:56] [RCON Client /127.0.0.1 #7/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[12:30:54] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[12:30:54] [RCON Client /127.0.0.1 #8/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[12:31:02] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[12:31:02] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[12:31:02] [RCON Client /127.0.0.1 #9/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[12:31:03] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[12:31:03] [RCON Client /127.0.0.1 #10/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[12:31:12] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 12]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 12]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 18]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 18]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 6]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 6]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 12]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 12]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 18]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 18]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 24]
-[12:31:12] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 24]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 6]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 6]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 24]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 24]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 0]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 0]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 12]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 12]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 18]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 18]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 30]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 30]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 0]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 0]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 6]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 6]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 24]
-[12:31:13] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 24]
-[12:31:14] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 30]
-[12:31:14] [RCON Client /127.0.0.1 #11/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[12:31:23] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[13:14:59] [Server thread/INFO]: [Rcon: Successfully filled 56 block(s)]
-[13:14:59] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[13:14:59] [RCON Client /127.0.0.1 #12/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[13:33:28] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[13:33:28] [RCON Client /127.0.0.1 #13/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[13:33:39] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[13:33:39] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[13:33:39] [RCON Client /127.0.0.1 #14/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[13:33:40] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[13:33:40] [RCON Client /127.0.0.1 #15/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[13:33:50] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[13:33:50] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 12]
-[13:33:50] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 12]
-[13:33:50] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 18]
-[13:33:50] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 18]
-[13:33:50] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 6]
-[13:33:50] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 6]
-[13:33:50] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 12]
-[13:33:50] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 12]
-[13:33:50] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 18]
-[13:33:50] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 18]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 24]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 24]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 6]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 6]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 24]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 24]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 0]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 0]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 12]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 12]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 18]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 18]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 30]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 30]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 0]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 0]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 6]
-[13:33:51] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 6]
-[13:33:52] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 24]
-[13:33:52] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 24]
-[13:33:52] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 30]
-[13:33:52] [RCON Client /127.0.0.1 #16/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[13:33:59] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[14:15:32] [Server thread/INFO]: [Rcon: Successfully filled 53 block(s)]
-[14:15:32] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[14:15:32] [RCON Client /127.0.0.1 #17/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[14:16:28] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[14:16:28] [RCON Client /127.0.0.1 #18/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[14:16:33] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[14:16:33] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[14:16:33] [RCON Client /127.0.0.1 #19/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[14:16:34] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[14:16:34] [RCON Client /127.0.0.1 #20/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[14:16:42] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[14:16:42] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 12]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 12]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 18]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 18]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 6]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 6]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 12]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 12]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 18]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 18]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 24]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 24]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 6]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 6]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 24]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 24]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 0]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 0]
-[14:16:43] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 12]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 12]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 18]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 18]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 30]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 30]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 0]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 0]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 6]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 6]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 24]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 24]
-[14:16:44] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 30]
-[14:16:44] [RCON Client /127.0.0.1 #21/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[14:16:53] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[14:58:24] [Server thread/INFO]: [Rcon: Successfully filled 51 block(s)]
-[14:58:24] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[14:58:24] [RCON Client /127.0.0.1 #22/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[16:15:20] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[16:15:20] [RCON Client /127.0.0.1 #23/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[16:15:36] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[16:15:36] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[16:15:36] [RCON Client /127.0.0.1 #24/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[16:15:37] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[16:15:37] [RCON Client /127.0.0.1 #25/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[16:15:41] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 12]
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 12]
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 18]
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 18]
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 6]
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 6]
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 12]
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 12]
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 18]
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 18]
-[16:15:41] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 24]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 24]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 6]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 6]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 24]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 24]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 0]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 0]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 12]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 12]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 18]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 18]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 30]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 30]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 0]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 0]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 6]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 6]
-[16:15:42] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 24]
-[16:15:43] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 24]
-[16:15:43] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 30]
-[16:15:43] [RCON Client /127.0.0.1 #26/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[16:15:51] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[16:57:23] [Server thread/INFO]: [Rcon: Successfully filled 61 block(s)]
-[16:57:23] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[16:57:23] [RCON Client /127.0.0.1 #27/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:10:57] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:10:57] [RCON Client /127.0.0.1 #28/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:11:02] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:11:02] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[17:11:02] [RCON Client /127.0.0.1 #29/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:11:02] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:11:02] [RCON Client /127.0.0.1 #30/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:11:10] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 12]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 12]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 18]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 18]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 6]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 6]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 12]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 12]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 18]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 18]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 24]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 24]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 6]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 6]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 24]
-[17:11:10] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 24]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 0]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 0]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 12]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 12]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 18]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 18]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 30]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 30]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 0]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 0]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 6]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 6]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 24]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 24]
-[17:11:11] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 30]
-[17:11:11] [RCON Client /127.0.0.1 #31/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:11:17] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:52:51] [Server thread/INFO]: [Rcon: Successfully filled 51 block(s)]
-[17:52:51] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[17:52:51] [RCON Client /127.0.0.1 #32/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:55:19] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:55:19] [RCON Client /127.0.0.1 #33/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:55:24] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:55:24] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[17:55:24] [RCON Client /127.0.0.1 #34/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:55:25] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:55:25] [RCON Client /127.0.0.1 #35/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:55:32] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 12]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 12]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 18]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 18]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 6]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 6]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 12]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 12]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 18]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 18]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 24]
-[17:55:32] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 24]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 6]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 6]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 24]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 24]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 0]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 0]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 12]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 12]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 18]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 18]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 12, -60, 30]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 18, -60, 30]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 0]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 24, -60, 0]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 6]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 6]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 0, -60, 24]
-[17:55:33] [Server thread/INFO]: [Rcon: Changed the block at 30, -60, 24]
-[17:55:34] [Server thread/INFO]: [Rcon: Changed the block at 6, -60, 30]
-[17:55:34] [RCON Client /127.0.0.1 #36/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:55:40] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[18:37:17] [Server thread/INFO]: [Rcon: Successfully filled 54 block(s)]
-[18:37:17] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[18:37:17] [RCON Client /127.0.0.1 #37/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: The server has stopped responding! This is (probably) not a Paper bug.
-[19:42:43] [Paper Watchdog Thread/ERROR]: If you see a plugin in the Server thread dump below, then please report it to that author
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	 *Especially* if it looks like HTTP or MySQL operations are occurring
-[19:42:43] [Paper Watchdog Thread/ERROR]: If you see a world save or edit, then it means you did far more than your server can handle at once
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	 If this is the case, consider increasing timeout-time in spigot.yml but note that this will replace the crash with LARGE lag spikes
-[19:42:43] [Paper Watchdog Thread/ERROR]: If you are unsure or still think this is a Paper bug, please report this to https://github.com/PaperMC/Paper/issues
-[19:42:43] [Paper Watchdog Thread/ERROR]: Be sure to include ALL relevant console errors and Minecraft crash reports
-[19:42:43] [Paper Watchdog Thread/ERROR]: Paper version: 1.21.11-132-c5eb079 (MC: 1.21.11)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 64 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1235)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1341)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000014729f83a68.run(Unknown Source)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Entire Thread Dump:
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Reference Handler
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 9 | Suspended: false | Native: false | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.Reference.waitForReferencePendingList(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.Reference.processPendingReferences(Reference.java:246)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.Reference$ReferenceHandler.run(Reference.java:208)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Finalizer
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 10 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Object.wait0(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Object.wait(Object.java:366)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Object.wait(Object.java:339)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.NativeReferenceQueue.await(NativeReferenceQueue.java:48)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:158)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.NativeReferenceQueue.remove(NativeReferenceQueue.java:89)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:173)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Signal Dispatcher
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 11 | Suspended: false | Native: false | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Attach Listener
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 12 | Suspended: false | Native: false | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Notification Thread
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 27 | Suspended: false | Native: false | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Common-Cleaner
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 28 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1852)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:140)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:186)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: DestroyJavaVM
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 41 | Suspended: false | Native: false | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Log4j2-AsyncAppenderEventDispatcher-1-Async
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 46 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ArrayBlockingQueue.take(ArrayBlockingQueue.java:420)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		org.apache.logging.log4j.core.appender.AsyncAppenderEventDispatcher.dispatchAll(AsyncAppenderEventDispatcher.java:100)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		org.apache.logging.log4j.core.appender.AsyncAppenderEventDispatcher.run(AsyncAppenderEventDispatcher.java:92)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: JNA Cleaner
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 49 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1852)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		com.sun.jna.internal.Cleaner$CleanerThread.run(Cleaner.java:154)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Timer hack thread
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 55 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.sleep0(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.sleep(Thread.java:509)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.Util$10.run(Util.java:950)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Yggdrasil Key Fetcher
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 56 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1763)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: PaperFilledProfileCache-cleanup-0
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 57 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1763)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Worker-Main-1
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 60 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1891)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1807)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Worker-Main-2
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 61 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1891)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1807)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Worker-Main-3
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 62 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1891)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1807)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Worker-Main-4
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 63 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1891)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1807)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Java2D Disposer
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 66 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:67)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:158)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:234)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.java2d.Disposer.run(Disposer.java:145)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: AWT-Shutdown
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 67 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Object.wait0(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Object.wait(Object.java:366)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Object.wait(Object.java:339)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.awt.AWTAutoShutdown.run(AWTAutoShutdown.java:291)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: AWT-Windows
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 68 | Suspended: false | Native: true | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.awt.windows.WToolkit.eventLoop(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.awt.windows.WToolkit.run(WToolkit.java:360)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: AWT-EventQueue-0
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 70 | Suspended: false | Native: true | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.FileFontStrike._getGlyphImageFromWindows(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.FileFontStrike.getGlyphImageFromWindows(FileFontStrike.java:305)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.FileFontStrike.getGlyphImageFromNative(FileFontStrike.java:283)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.FileFontStrike.getGlyphImagePtr(FileFontStrike.java:356)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.FileFontStrike.getGlyphMetrics(FileFontStrike.java:815)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.FileFontStrike.getGlyphAdvance(FileFontStrike.java:653)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.FileFontStrike.getGlyphAdvance(FileFontStrike.java:573)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.CompositeStrike.getGlyphAdvance(CompositeStrike.java:149)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.CompositeStrike.getCodePointAdvance(CompositeStrike.java:160)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.FontDesignMetrics.handleCharWidth(FontDesignMetrics.java:414)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.FontDesignMetrics.getLatinCharWidth(FontDesignMetrics.java:423)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.font.FontDesignMetrics.charsWidth(FontDesignMetrics.java:505)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.swing.SwingUtilities2.getFontCharsWidth(SwingUtilities2.java:961)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.text.Utilities.getTabbedTextWidth(Utilities.java:358)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.text.Utilities.getTabbedTextWidth(Utilities.java:287)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.text.Utilities.getTabbedTextWidth(Utilities.java:252)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.text.PlainView.getLineWidth(PlainView.java:814)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.text.PlainView.updateDamage(PlainView.java:682)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.text.PlainView.insertUpdate(PlainView.java:591)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.plaf.basic.BasicTextUI$RootView.insertUpdate(BasicTextUI.java:1727)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.plaf.basic.BasicTextUI$UpdateHandler.insertUpdate(BasicTextUI.java:1994)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:227)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:781)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:740)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.text.PlainDocument.insertString(PlainDocument.java:131)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.gui.MinecraftServerGui.print(MinecraftServerGui.java:174)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.gui.MinecraftServerGui.lambda$print$2(MinecraftServerGui.java:164)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.gui.MinecraftServerGui$$Lambda/0x000001472a084580.run(Unknown Source)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.EventQueue$4.run(EventQueue.java:720)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.EventQueue$4.run(EventQueue.java:714)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.security.AccessController.executePrivileged(AccessController.java:778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.security.AccessController.doPrivileged(AccessController.java:400)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.EventQueue.dispatchEvent(EventQueue.java:742)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: TimerQueue
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 72 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1763)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.DelayQueue.take(DelayQueue.java:254)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/javax.swing.TimerQueue.run(TimerQueue.java:165)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: D3D Screen Updater
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 74 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Object.wait0(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Object.wait(Object.java:366)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.desktop@21.0.12.1/sun.java2d.d3d.D3DScreenUpdateManager.run(D3DScreenUpdateManager.java:425)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Thread-1
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 71 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		com.mojang.logging.LogQueues.getNextLogEvent(LogQueues.java:41)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.gui.MinecraftServerGui.lambda$buildChatPanel$1(MinecraftServerGui.java:138)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.gui.MinecraftServerGui$$Lambda/0x000001472a080000.run(Unknown Source)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 64 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1235)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1341)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000014729f83a68.run(Unknown Source)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Paper Common Worker #0
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 82 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:221)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.mainLoop(PrioritisedQueueExecutorThread.java:115)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.doRun(PrioritisedQueueExecutorThread.java:122)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.run(PrioritisedQueueExecutorThread.java:49)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Paper Common Worker #1
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 83 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:221)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.mainLoop(PrioritisedQueueExecutorThread.java:115)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.doRun(PrioritisedQueueExecutorThread.java:122)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.run(PrioritisedQueueExecutorThread.java:49)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Paper Common Worker #2
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 84 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:221)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.mainLoop(PrioritisedQueueExecutorThread.java:115)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.doRun(PrioritisedQueueExecutorThread.java:122)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.run(PrioritisedQueueExecutorThread.java:49)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Paper Common Worker #3
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 85 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:221)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.mainLoop(PrioritisedQueueExecutorThread.java:115)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.doRun(PrioritisedQueueExecutorThread.java:122)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.run(PrioritisedQueueExecutorThread.java:49)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Paper I/O Worker #0
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 86 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:221)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.mainLoop(PrioritisedQueueExecutorThread.java:115)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.doRun(PrioritisedQueueExecutorThread.java:122)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		ca.spottedleaf.concurrentutil.executor.thread.PrioritisedQueueExecutorThread.run(PrioritisedQueueExecutorThread.java:49)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Paper Watchdog Thread
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 87 | Suspended: false | Native: false | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/sun.management.ThreadImpl.dumpThreads0(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:518)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:506)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		org.spigotmc.WatchdogThread.run(WatchdogThread.java:118)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: pool-8-thread-1
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 88 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1763)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Netty NIO IO #0
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 89 | Suspended: false | Native: true | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Thread is waiting on monitor(s):
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		Locked on:java.base@21.0.12.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		Locked on:java.base@21.0.12.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/sun.nio.ch.WEPoll.wait(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/sun.nio.ch.WEPollSelectorImpl.doSelect(WEPollSelectorImpl.java:114)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		io.netty.channel.nio.SelectedSelectionKeySetSelector.select(SelectedSelectionKeySetSelector.java:62)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		io.netty.channel.nio.NioIoHandler.select(NioIoHandler.java:657)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:434)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Worker-Main-5
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 90 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.parkUntil(LockSupport.java:449)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1889)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1807)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Worker-Main-6
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 91 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1891)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1807)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: spark-monitoring-thread
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 92 | Suspended: false | Native: true | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		jdk.management@21.0.12.1/com.sun.management.internal.OperatingSystemImpl.getProcessCpuLoad0(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		jdk.management@21.0.12.1/com.sun.management.internal.OperatingSystemImpl.getProcessCpuLoad(OperatingSystemImpl.java:89)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.invoke.LambdaForm$DMH/0x000001472a3a5000.invokeInterface(LambdaForm$DMH)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.invoke.LambdaForm$MH/0x000001472a448400.invoke(LambdaForm$MH)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.invoke.Invokers$Holder.invokeExact_MT(Invokers$Holder)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl(DirectMethodHandleAccessor.java:153)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.reflect.Method.invoke(Method.java:580)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		sun.reflect.misc.Trampoline.invoke(MethodUtil.java:64)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(DirectMethodHandle$Holder)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.invoke.LambdaForm$MH/0x000001472a3d5c00.invoke(LambdaForm$MH)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.invoke.LambdaForm$MH/0x0000014729028c00.invokeExact_MT(LambdaForm$MH)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl(DirectMethodHandleAccessor.java:156)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.reflect.Method.invoke(Method.java:580)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/sun.reflect.misc.MethodUtil.invoke(MethodUtil.java:97)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:193)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:175)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:115)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:52)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.mbeanserver.MBeanIntrospector.invokeM(MBeanIntrospector.java:236)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.mbeanserver.PerInterface.getAttribute(PerInterface.java:83)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.mbeanserver.MBeanSupport.getAttribute(MBeanSupport.java:206)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/javax.management.StandardMBean.getAttribute(StandardMBean.java:372)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.getAttribute(DefaultMBeanServerInterceptor.java:636)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.mbeanserver.JmxMBeanServer.getAttribute(JmxMBeanServer.java:679)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.mbeanserver.MXBeanProxy$GetHandler.invoke(MXBeanProxy.java:122)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/com.sun.jmx.mbeanserver.MXBeanProxy.invoke(MXBeanProxy.java:167)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.management@21.0.12.1/javax.management.MBeanServerInvocationHandler.invoke(MBeanServerInvocationHandler.java:258)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		jdk.proxy2/jdk.proxy2.$Proxy74.getProcessCpuLoad(Unknown Source)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		me.lucko.spark.paper.common.monitor.cpu.CpuMonitor.processLoad(CpuMonitor.java:118)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		me.lucko.spark.paper.common.monitor.cpu.CpuMonitor$RollingAverageCollectionTask.run(CpuMonitor.java:151)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Paper Async Task Handler Thread - 0
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 93 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: spark-java-sampler-0-0
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 94 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1170)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: spark-java-sampler-0-1
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 95 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1177)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: spark-java-sampler-0-2
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 96 | Suspended: false | Native: false | State: TIMED_WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1763)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: spark-java-sampler-0-3
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 97 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1170)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: spark-java-sampler-0-4
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 98 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1170)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: spark-java-sampler-0-5
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 99 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1177)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: RCON Listener #1
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 100 | Suspended: false | Native: true | State: RUNNABLE
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/sun.nio.ch.Net.poll(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/sun.nio.ch.NioSocketImpl.park(NioSocketImpl.java:191)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/sun.nio.ch.NioSocketImpl.timedAccept(NioSocketImpl.java:703)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/sun.nio.ch.NioSocketImpl.accept(NioSocketImpl.java:745)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.net.ServerSocket.implAccept(ServerSocket.java:698)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.net.ServerSocket.platformImplAccept(ServerSocket.java:663)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.net.ServerSocket.implAccept(ServerSocket.java:639)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.net.ServerSocket.implAccept(ServerSocket.java:585)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.net.ServerSocket.accept(ServerSocket.java:543)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.rcon.thread.RconThread.run(RconThread.java:39)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Craft Async Scheduler Management Thread
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 101 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Paper Async Task Handler Thread - 1
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 102 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Dimension-Data-IO-Worker-1
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 111 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Dimension-Data-IO-Worker-2
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 112 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Dimension-Data-IO-Worker-3
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 113 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Paper Watchdog Thread/ERROR]: Current Thread: Dimension-Data-IO-Worker-4
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	PID: 114 | Suspended: false | Native: false | State: WAITING
-[19:42:43] [Paper Watchdog Thread/ERROR]: 	Stack:
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/jdk.internal.misc.Unsafe.park(Native Method)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.runWith(Thread.java:1596)
-[19:42:43] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.12.1/java.lang.Thread.run(Thread.java:1583)
-[19:42:43] [Paper Watchdog Thread/ERROR]: ------------------------------
-[19:42:43] [Server thread/INFO]: Stopping server
-[19:42:43] [Server thread/INFO]: [MushroomLogger] Disabling MushroomLogger v1.0.0
-[19:42:43] [Server thread/INFO]: [MushroomLogger] MushroomLogger disabled. CSV closed.
-[19:42:43] [Server thread/WARN]: Failed to flush log messages before plugin unload.
-[19:42:44] [Server thread/INFO]: Saving players
-[19:42:44] [Server thread/INFO]: Saving worlds
-[19:42:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world' in 0.03s
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
-[19:42:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.00s
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
-[19:42:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0.00s
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
-[19:42:44] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
-[19:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[19:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[19:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[19:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[19:42:44] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
-[19:42:44] [Server thread/INFO]: All RegionFile I/O tasks to complete
-[19:42:44] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
-[19:42:44] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+[17:06:21] [Server thread/INFO]: Default game type: CREATIVE
+[17:06:21] [Server thread/INFO]: Generating keypair
+[17:06:21] [Server thread/INFO]: Starting Minecraft server on *:25565
+[17:06:21] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[17:06:21] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[17:06:21] [Server thread/INFO]: [MushroomLogger] Loading server plugin MushroomLogger v1.0.0
+[17:06:21] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[17:06:21] [Server thread/INFO]: Preparing level "world"
+[17:06:23] [Server thread/INFO]: Loading 1292 persistent chunks for world 'minecraft:overworld'...
+[17:06:23] [Server thread/INFO]: Preparing spawn area: 0%
+[17:06:24] [Server thread/INFO]: Preparing spawn area: 0%
+[17:06:24] [Server thread/INFO]: Preparing spawn area: 0%
+[17:06:25] [Server thread/INFO]: Preparing spawn area: 12%
+[17:06:25] [Server thread/INFO]: Preparing spawn area: 56%
+[17:06:25] [Server thread/INFO]: Prepared spawn area in 2167 ms
+[17:06:25] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[17:06:25] [Server thread/INFO]: Prepared spawn area in 2 ms
+[17:06:25] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[17:06:25] [Server thread/INFO]: Prepared spawn area in 2 ms
+[17:06:25] [Server thread/INFO]: Done preparing level "world" (3.985s)
+[17:06:25] [Server thread/INFO]: [MushroomLogger] Enabling MushroomLogger v1.0.0
+[17:06:25] [Server thread/INFO]: [MushroomLogger] CSV file created: C:\VS Code\Minecraft_Mushroom_Propagation_Modelling\Server\plugins\MushroomLogger\mushroom_spread_20261210_170625.csv
+[17:06:25] [Server thread/INFO]: [MushroomLogger] MushroomLogger enabled. Logging to CSV.
+[17:06:26] [Server thread/INFO]: [spark] Starting background profiler...
+[17:06:26] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[17:06:26] [Server thread/INFO]: Starting remote control listener
+[17:06:26] [Server thread/INFO]: Thread RCON Listener started
+[17:06:26] [Server thread/INFO]: RCON running on 0.0.0.0:25575
+[17:06:26] [Server thread/INFO]: Running delayed init tasks
+[17:06:26] [Server thread/INFO]: Done (46.838s)! For help, type "help"
+[17:06:28] [Paper Async Task Handler Thread - 1/WARN]: *************************************************************************************
+[17:06:28] [Paper Async Task Handler Thread - 1/WARN]: You are running the latest build for your Minecraft version (1.21.11)
+[17:06:28] [Paper Async Task Handler Thread - 1/WARN]: However, you are 6 release(s) behind the latest stable release (26.3)!
+[17:06:28] [Paper Async Task Handler Thread - 1/WARN]: It is recommended that you update as soon as possible
+[17:06:28] [Paper Async Task Handler Thread - 1/WARN]: https://papermc.io/downloads/paper
+[17:06:28] [Paper Async Task Handler Thread - 1/WARN]: *************************************************************************************
+[17:07:12] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[17:07:13] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[17:07:20] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[17:07:20] [RCON Client /127.0.0.1 #3/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[17:07:27] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[17:07:27] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
+[17:07:27] [RCON Client /127.0.0.1 #4/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[17:07:28] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[17:07:28] [RCON Client /127.0.0.1 #5/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[17:07:46] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 15]
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 9]
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 15]
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 15]
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 21]
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 9]
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 9]
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 21]
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 21]
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 3]
+[17:07:47] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 15]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 15]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 27]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 3]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 3]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 9]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 9]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 21]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 21]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 27]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 27]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 3]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 3]
+[17:07:48] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 27]
+[17:07:48] [RCON Client /127.0.0.1 #6/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[17:07:55] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[17:49:28] [Server thread/INFO]: [Rcon: Successfully filled 48 block(s)]
+[17:49:28] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
+[17:49:28] [RCON Client /127.0.0.1 #7/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[18:29:16] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[18:29:16] [RCON Client /127.0.0.1 #8/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[18:29:20] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[18:29:20] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
+[18:29:20] [RCON Client /127.0.0.1 #9/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[18:29:21] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[18:29:21] [RCON Client /127.0.0.1 #10/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[18:29:24] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 15]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 9]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 15]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 15]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 21]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 9]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 9]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 21]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 21]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 3]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 15]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 15]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 27]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 3]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 3]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 9]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 9]
+[18:29:25] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 21]
+[18:29:26] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 21]
+[18:29:26] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 27]
+[18:29:26] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 27]
+[18:29:26] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 3]
+[18:29:26] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 3]
+[18:29:26] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 27]
+[18:29:26] [RCON Client /127.0.0.1 #11/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[18:29:31] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[20:05:17] [Server thread/INFO]: [Rcon: Successfully filled 42 block(s)]
+[20:05:17] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
+[20:05:17] [RCON Client /127.0.0.1 #12/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[21:23:18] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[21:23:18] [RCON Client /127.0.0.1 #13/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[21:23:23] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[21:23:23] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
+[21:23:23] [RCON Client /127.0.0.1 #14/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[21:23:24] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[21:23:24] [RCON Client /127.0.0.1 #15/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[21:23:28] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 15]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 9]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 15]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 15]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 21]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 9]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 9]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 21]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 21]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 3]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 15]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 15]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 15, -60, 27]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 3]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 3]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 9]
+[21:23:28] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 9]
+[21:23:29] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 21]
+[21:23:29] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 21]
+[21:23:29] [Server thread/INFO]: [Rcon: Changed the block at 9, -60, 27]
+[21:23:29] [Server thread/INFO]: [Rcon: Changed the block at 21, -60, 27]
+[21:23:29] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 3]
+[21:23:29] [Server thread/INFO]: [Rcon: Changed the block at 27, -60, 3]
+[21:23:29] [Server thread/INFO]: [Rcon: Changed the block at 3, -60, 27]
+[21:23:29] [RCON Client /127.0.0.1 #16/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[21:23:35] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[22:05:09] [Server thread/INFO]: [Rcon: Successfully filled 39 block(s)]
+[22:05:09] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
+[22:05:09] [RCON Client /127.0.0.1 #17/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[22:05:58] [Server thread/INFO]: Stopping server
+[22:05:58] [Server thread/INFO]: [MushroomLogger] Disabling MushroomLogger v1.0.0
+[22:05:58] [Server thread/INFO]: [MushroomLogger] MushroomLogger disabled. CSV closed.
+[22:05:58] [Server thread/INFO]: Saving players
+[22:05:58] [Server thread/INFO]: Saving worlds
+[22:05:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Saved 4 block chunks, 0 entity chunks, 0 poi chunks in world 'world' in 0.03s
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[22:05:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.00s
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[22:05:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0.00s
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[22:05:58] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[22:05:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[22:05:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[22:05:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[22:05:58] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[22:05:58] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[22:05:58] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[22:05:58] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[22:05:58] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

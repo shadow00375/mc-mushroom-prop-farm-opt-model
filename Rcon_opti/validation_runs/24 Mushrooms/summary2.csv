@@ -1,0 +1,4 @@
+run_id,count,spacing,start_utc,end_utc,start_gametime,end_gametime,elapsed_gametime,overshoot_ticks,initial_count,final_count,observed_new,logged_events,mushroom,status
+validation_24_20261210_090746,24,6,2026-12-10T09:07:48.799447Z,2026-12-10T09:49:28.788295Z,12097651,12147651,50000,0,24,48,24,0,red,completed
+validation_24_20261210_102924,24,6,2026-12-10T10:29:26.387952Z,2026-12-10T12:05:17.461913Z,12195603,12245604,50001,1,24,42,18,0,red,completed
+validation_24_20261210_132327,24,6,2026-12-10T13:23:29.430478Z,2026-12-10T14:05:09.450107Z,12266276,12316277,50001,1,24,39,15,0,red,completed
