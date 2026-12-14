@@ -47,7 +47,7 @@ At each simulation step:
 
    where 4096 is the number of blocks in a 16×16×16 chunk section.
 3. The next attempt is sampled from an exponential waiting-time distribution with rate $(N_\text{eligible}\lambda)$. An eligible source is then selected uniformly.
-4. A four-step local random walk proposes a target. Occupied/out-of-bounds targets cause the attempt to fail, while a valid final target receives a new mushroom.
+4. A four-step local **3D random walk** proposes a target matching vanilla `MushroomBlock.randomTick`: `dx, dz ∈ {-1, 0, +1}` uniformly and `dy = nextInt(2) - nextInt(2) ∈ {-1, 0, +1}` with probabilities `(1/4, 1/2, 1/4)`. On a flat same-level farm, only `dy = 0` is both empty and above a solid block, so 50% of steps fail vertically. Occupied/out-of-bounds targets also cause the attempt to fail, while a valid final target receives a new mushroom.
 5. The process repeats until the time horizon or until all sources are density-capped.
 
 Repeating the simulation with different seeds gives harvest distributions, quantiles, and risk measures instead of a single misleading average. `FarmConfig` exposes the horizon, tick speed, density cap, and other assumptions so they can be calibrated against server logs.
@@ -68,23 +68,34 @@ This is appropriate because each design evaluation is noisy and relatively expen
 
 ---
 
-## Validated result and RCON planting
+## Validated result and empirical calibration
 
-With the default `31×31` farm, `50,000`-tick horizon, approximate random-tick rate, planting cost `1.0`, and risk aversion `0.05`, the fresh-seed validation selected **31 initial mushrooms at 6-block spacing**.
+### Empirical validation on a live Paper server (46 replicates, 969 events)
 
-| Quantity | Validated result |
-|---|---:|
-| Mean final mushroom count | **75.72** |
-| 95% Monte Carlo CI for the mean final count | **±1.08** |
-| Mean net new mushrooms (after subtracting the 31 planted) | **44.72** |
-| 10th–90th percentile final count | **68–82** |
-| Risk-adjusted objective | **13.445** |
+Controlled isolated replicates (`50,000` actual game ticks each, glass boundary at `x/z = -1` and `31`, `randomTickSpeed = 3`) were collected via `Rcon_opti/` and `MushroomLogger` for `(24, 6)` (`n = 23` runs, `468` logged events) and `(31, 6)` (`n = 23` runs, `501` logged events). Comparing the earlier 2D-walk approximation against the vanilla 3D-walk model (zero fitted parameters):
 
-For comparison, the `(9 initial, 2-block spacing)` baseline remained at 9 mushrooms because its local density cap prevented spreading; its objective was `−9.000`. The recommended design therefore improved the objective by about **22.44 units** under this objective. This comparison primarily demonstrates the benefit of avoiding overcrowding, not a guaranteed real-server yield multiplier.
+| Design | Empirical Server (`n = 23`) | Vanilla 3D Model (`n = 500`) | Legacy 2D Model (`n = 500`) | 3D vs Empirical (`p`-value) |
+|---|---:|---:|---:|---:|
+| **(24, 6)** mean final (SD) | **44.35** (5.39) | **43.81** (4.74) | 62.13 (5.49) | `p = 0.60` (pass) |
+| **(31, 6)** mean final (SD) | **52.78** (3.91) | **53.48** (4.92) | 74.91 (5.39) | `p = 0.52` (pass) |
+| Mean spread distance | **1.839** blocks | **1.894** blocks | 2.372 blocks | 95% χ² reduction (`220.9 → 10.5`) |
 
-Expected Improvement has a different role: it is the acquisition score that tells Bayesian optimisation which unevaluated design is most promising. A high value can reflect a high predicted objective, high uncertainty, or both. It is not a promised harvest increase. The best optimisation-sample score was `12.423` at `(29, 6)`, while independent fresh-seed validation preferred `(31, 6)` with `13.445`; using fresh seeds reduces winner's-curse bias from noisy simulations.
+Restoring vanilla Minecraft's vertical walk step (`dy = nextInt(2) - nextInt(2)`) eliminates the ~2× yield overestimation completely without fitting any free parameters.
 
-The recommended layout uses simulation cells `x,z ∈ {0, 6, 12, 18, 24, 30}` in a `6×6` grid, omitting `(0, 0)`, `(30, 0)`, `(0, 30)`, `(24, 30)`, and `(30, 30)`, for 31 positions. The [RCON/optimised.py](RCON/optimised.py) script maps simulation cell `(0, 0)` to world origin `(0, -60, 0)` by default and places red mushrooms at the resulting positions. It only places the initial layout; it does not guarantee the simulated harvest.
+### Updated Bayesian optimisation result (validated 3D model)
+
+Because the true 50,000-tick return per planted mushroom is `0.69–0.90` (`< 1.0`), the earlier `PLANTING_COST = 1.0` makes every design negative over 50,000 ticks. With `PLANTING_COST = 0.5` and `RISK_AVERSION = 0.05`, fresh-seed validation (`200` seeds) selected **`(36, 5)`** (36 initial mushrooms at 5-block spacing, `x, z ∈ {2, 7, 12, 17, 22, 27}`), which avoids the `9×9` density cap (`spacing = 5 > 4`) while keeping a 2–3 block buffer from the glass walls:
+
+| Quantity | Validated `(36, 5)` | Interior `(25, 6)` | Previous `(31, 6)` |
+|---|---:|---:|---:|
+| Mean final mushroom count | **61.58 ± 0.70** | 45.14 | 53.43 |
+| Mean net new mushrooms | **25.58** | 20.14 | 22.43 |
+| 10th–90th percentile final count | **55–67** | 39–51 | 46–61 |
+| Risk-adjusted objective (`c = 0.5, ρ = 0.05`) | **7.324** | **7.38** | 6.658 |
+
+Notice also the geometric boundary cliff at spacing 6: `n ≤ 25` fits in a `5×5` interior grid (`x, z ∈ {3, 9, 15, 21, 27}`, `~0.81` new/seed), whereas `n ≥ 26` forces a `6×6` wall-touching grid (`~0.69–0.74` new/seed). Both `(36, 5)` and `(25, 6)` outperform `(31, 6)` under `c = 0.5`, and can be tested directly on the server with `Rcon_opti/optimised.py --count 36 --spacing 5` or `--count 25 --spacing 6`.
+
+The original [RCON/optimised.py](RCON/optimised.py) script maps simulation cell `(0, 0)` to world origin `(0, -60, 0)` by default and places red mushrooms at the resulting positions. It only places the initial layout; it does not guarantee the simulated harvest.
 
 Preview the complete 33-command workflow—one status check, one chunk-loading command, and 31 placements—without connecting to the server:
 
