@@ -95,6 +95,20 @@ Because the true 50,000-tick return per planted mushroom is `0.69–0.90` (`< 1.
 
 Notice also the geometric boundary cliff at spacing 6: `n ≤ 25` fits in a `5×5` interior grid (`x, z ∈ {3, 9, 15, 21, 27}`, `~0.81` new/seed), whereas `n ≥ 26` forces a `6×6` wall-touching grid (`~0.69–0.74` new/seed). Both `(36, 5)` and `(25, 6)` outperform `(31, 6)` under `c = 0.5`, and can be tested directly on the server with `Rcon_opti/optimised.py --count 36 --spacing 5` or `--count 25 --spacing 6`.
 
+### Dual-species hybrid model (Red + Brown interleaved)
+
+Because vanilla Minecraft's `9×9×3` density cap (`< 5`) counts **only same-type mushrooms**, red and brown mushrooms can be interleaved on the same `31×31` farm with a body-centred half-spacing offset (`(s // 2, s // 2)`), competing only for physical block occupancy. Section 5 of `2310.ipynb` builds this dual-species simulator and BO on top of the validated 3D model without modifying the single-species results (`200` fresh seeds):
+
+| Design (`Red + Brown`, spacing) | Total initial | Mean final | Mean net new | `new / n_init` | Objective (`c = 0.5`) | Objective (`c = 0.0`) |
+|---|---:|---:|---:|---:|---:|---:|
+| **Dual `(25 + 25, s = 6)`** *(best risk-adjusted)* | 50 | **88.73 ± 0.93** | **38.73** | **0.775** | **13.396** | 38.396 |
+| Dual `(36 + 25, s = 6)` *(asymmetric)* | 61 | 104.79 | 43.79 | 0.718 | 12.952 | 43.452 |
+| **Dual `(36 + 36, s = 5)`** *(max total yield)* | 72 | **120.26 ± 0.85** | **48.26** | 0.670 | 11.947 | **47.947** |
+| Single `(25, 6)` *(reference)* | 25 | 45.26 | 20.26 | 0.810 | 7.517 | 20.017 |
+| Single `(36, 5)` *(reference)* | 36 | 61.62 | 25.62 | 0.712 | 7.376 | 25.376 |
+
+Interleaving red and brown nearly doubles farm output on the exact same `31×31` footprint (+81% on the `c = 0.5` objective with `(25+25, s=6)`, and +88% raw net harvest with `(36+36, s=5)`). Diagnostics are saved to `stochastic_outputs/hybrid_dual_species.png` and `stochastic_outputs/hybrid_dual_species_validation.csv`.
+
 The original [RCON/optimised.py](RCON/optimised.py) script maps simulation cell `(0, 0)` to world origin `(0, -60, 0)` by default and places red mushrooms at the resulting positions. It only places the initial layout; it does not guarantee the simulated harvest.
 
 Preview the complete 33-command workflow—one status check, one chunk-loading command, and 31 placements—without connecting to the server:
