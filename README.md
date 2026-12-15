@@ -30,7 +30,7 @@ These rules make each run different: a single deterministic growth curve cannot 
 1. What is the distribution of growth and harvest outcomes? → **stochastic simulation + Monte Carlo**
 2. What does the actual spread look like? → **real-game data collection**
 3. Which initial planting count and spacing give the best risk-adjusted yield? → **Gaussian-process Bayesian optimisation**
-4. What governs spread distance and direction? → **lineage and displacement analysis of logger data**
+4. What governs spread distance and direction? → **displacement & 9×9 heatmap analysis of logger data**
 
 ---
 
@@ -56,7 +56,7 @@ Repeating the simulation with different seeds gives harvest distributions, quant
 
 ## Planting optimisation
 
-Random Forest is not used for the optimisation task. Instead, `2310.ipynb` uses **Bayesian optimisation with a Gaussian-process (GP) surrogate**:
+`2310.ipynb` uses **Bayesian optimisation with a Gaussian-process (GP) surrogate**:
 
 - **Decision variables:** initial mushroom count and square-grid spacing.
 - **Simulation objective:** expected net new mushrooms, minus a configurable planting cost and a penalty for outcome variability.
@@ -72,15 +72,14 @@ This is appropriate because each design evaluation is noisy and relatively expen
 
 ### Empirical validation on a live Paper server (46 replicates, 969 events)
 
-Controlled isolated replicates (`50,000` actual game ticks each, glass boundary at `x/z = -1` and `31`, `randomTickSpeed = 3`) were collected via `Rcon_opti/` and `MushroomLogger` for `(24, 6)` (`n = 23` runs, `468` logged events) and `(31, 6)` (`n = 23` runs, `501` logged events). Comparing the earlier 2D-walk approximation against the vanilla 3D-walk model (zero fitted parameters):
+Controlled isolated replicates (`50,000` actual game ticks each, glass boundary at `x/z = -1` and `31`, `randomTickSpeed = 3`) were collected via `Rcon_opti/` and `MushroomLogger` for `(24, 6)` (`n = 23` runs, `468` logged events) and `(31, 6)` (`n = 23` runs, `501` logged events). Comparing our vanilla flat-farm simulator (`dy = nextInt(2) - nextInt(2)`, zero fitted parameters) against the live server:
 
-| Design | Empirical Server (`n = 23`) | Vanilla 3D Model (`n = 500`) | Legacy 2D Model (`n = 500`) | 3D vs Empirical (`p`-value) |
-|---|---:|---:|---:|---:|
-| **(24, 6)** mean final (SD) | **44.35** (5.39) | **43.81** (4.74) | 62.13 (5.49) | `p = 0.60` (pass) |
-| **(31, 6)** mean final (SD) | **52.78** (3.91) | **53.48** (4.92) | 74.91 (5.39) | `p = 0.52` (pass) |
-| Mean spread distance | **1.839** blocks | **1.894** blocks | 2.372 blocks | 95% χ² reduction (`220.9 → 10.5`) |
-
-Restoring vanilla Minecraft's vertical walk step (`dy = nextInt(2) - nextInt(2)`) eliminates the ~2× yield overestimation completely without fitting any free parameters.
+| Design | Empirical Server (`n = 23`) | Vanilla 3D Model (`n = 500`) | Model vs Empirical (`p`-value) |
+|---|---:|---:|---:|
+| **(24, 6)** mean final (SD) | **44.35** (5.39) | **43.81** (4.74) | `p = 0.60` (pass) |
+| **(31, 6)** mean final (SD) | **52.78** (3.91) | **53.48** (4.92) | `p = 0.52` (pass) |
+| Mean spread distance | **1.839** blocks | **1.894** blocks | Ring clustering $\chi^2 = 6.94$ (pass) |
+| Spread chance per tick | **3.98%** (95% CI `3.77–4.19%`) | **4.00%** (`1/25`) | Consistent with vanilla `4%` |
 
 ### Updated Bayesian optimisation result (validated 3D model)
 
@@ -140,8 +139,8 @@ The script defaults to `setblock ... keep`, so it will not overwrite non-air blo
 | 3 | Timestamp → tick conversion using live server tick rate | Python + RCON |
 | 4 | Gaussian-process Bayesian optimisation of initial count and spacing | NumPy (Matérn 5/2 GP + Expected Improvement) |
 | 5 | Independent-seed validation and risk-adjusted planting recommendation | NumPy + pandas |
-| 6 | Lineage reconstruction to study family trees and displacement distribution | pandas + networkx |
-| 7 | 9×9 heatmap of spread around a source mushroom | matplotlib |
+| 6 | Empirical verification of the 4% spread rule and 9×9 spatial clustering heatmap (Appendix A) | NumPy + matplotlib |
+| 7 | Dual-species interleaved (Red + Brown) hybrid modelling & `Rcon_hybrid/` validation workflow | NumPy + RCON |
 
 The logger CSV files remain in `Server/plugins/MushroomLogger/`. The simulation can run without a CSV; the logged data are used for separate empirical checks and for calibrating the model assumptions.
 
