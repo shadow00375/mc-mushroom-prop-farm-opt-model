@@ -1,0 +1,762 @@
+{
+  "schema_version": 2,
+  "mode": "hybrid_dual_species",
+  "run_id": "hybrid_25R_25B_s6_20261215_042736",
+  "status": "completed",
+  "red_count": 25,
+  "brown_count": 25,
+  "total_initial": 50,
+  "spacing": 6,
+  "horizon_ticks": 50000,
+  "origin": [
+    0,
+    -60,
+    0
+  ],
+  "farm_size": 31,
+  "farm_bounds_xz": [
+    0,
+    30,
+    0,
+    30
+  ],
+  "dimension": "minecraft:overworld",
+  "random_tick_speed": 3,
+  "start_utc": "2026-12-15T04:27:39.687597Z",
+  "start_gametime": 13413116,
+  "target_gametime": 13463116,
+  "logger_csv": "C:\\VS Code\\Minecraft_Mushroom_Propagation_Modelling\\Server\\plugins\\MushroomLogger\\mushroom_spread_20261215_113418.csv",
+  "initial_red_positions": [
+    [
+      13,
+      -60,
+      13
+    ],
+    [
+      13,
+      -60,
+      7
+    ],
+    [
+      7,
+      -60,
+      13
+    ],
+    [
+      19,
+      -60,
+      13
+    ],
+    [
+      13,
+      -60,
+      19
+    ],
+    [
+      7,
+      -60,
+      7
+    ],
+    [
+      19,
+      -60,
+      7
+    ],
+    [
+      7,
+      -60,
+      19
+    ],
+    [
+      19,
+      -60,
+      19
+    ],
+    [
+      13,
+      -60,
+      1
+    ],
+    [
+      1,
+      -60,
+      13
+    ],
+    [
+      25,
+      -60,
+      13
+    ],
+    [
+      13,
+      -60,
+      25
+    ],
+    [
+      7,
+      -60,
+      1
+    ],
+    [
+      19,
+      -60,
+      1
+    ],
+    [
+      1,
+      -60,
+      7
+    ],
+    [
+      25,
+      -60,
+      7
+    ],
+    [
+      1,
+      -60,
+      19
+    ],
+    [
+      25,
+      -60,
+      19
+    ],
+    [
+      7,
+      -60,
+      25
+    ],
+    [
+      19,
+      -60,
+      25
+    ],
+    [
+      1,
+      -60,
+      1
+    ],
+    [
+      25,
+      -60,
+      1
+    ],
+    [
+      1,
+      -60,
+      25
+    ],
+    [
+      25,
+      -60,
+      25
+    ]
+  ],
+  "initial_brown_positions": [
+    [
+      16,
+      -60,
+      16
+    ],
+    [
+      16,
+      -60,
+      10
+    ],
+    [
+      10,
+      -60,
+      16
+    ],
+    [
+      22,
+      -60,
+      16
+    ],
+    [
+      16,
+      -60,
+      22
+    ],
+    [
+      10,
+      -60,
+      10
+    ],
+    [
+      22,
+      -60,
+      10
+    ],
+    [
+      10,
+      -60,
+      22
+    ],
+    [
+      22,
+      -60,
+      22
+    ],
+    [
+      16,
+      -60,
+      4
+    ],
+    [
+      4,
+      -60,
+      16
+    ],
+    [
+      28,
+      -60,
+      16
+    ],
+    [
+      16,
+      -60,
+      28
+    ],
+    [
+      10,
+      -60,
+      4
+    ],
+    [
+      22,
+      -60,
+      4
+    ],
+    [
+      4,
+      -60,
+      10
+    ],
+    [
+      28,
+      -60,
+      10
+    ],
+    [
+      4,
+      -60,
+      22
+    ],
+    [
+      28,
+      -60,
+      22
+    ],
+    [
+      10,
+      -60,
+      28
+    ],
+    [
+      22,
+      -60,
+      28
+    ],
+    [
+      4,
+      -60,
+      4
+    ],
+    [
+      28,
+      -60,
+      4
+    ],
+    [
+      4,
+      -60,
+      28
+    ],
+    [
+      28,
+      -60,
+      28
+    ]
+  ],
+  "residual_mushrooms_removed": {
+    "red": 0,
+    "brown": 0
+  },
+  "planting_responses": [
+    {
+      "species": "red",
+      "position": [
+        13,
+        -60,
+        13
+      ],
+      "response": "Changed the block at 13, -60, 13"
+    },
+    {
+      "species": "red",
+      "position": [
+        13,
+        -60,
+        7
+      ],
+      "response": "Changed the block at 13, -60, 7"
+    },
+    {
+      "species": "red",
+      "position": [
+        7,
+        -60,
+        13
+      ],
+      "response": "Changed the block at 7, -60, 13"
+    },
+    {
+      "species": "red",
+      "position": [
+        19,
+        -60,
+        13
+      ],
+      "response": "Changed the block at 19, -60, 13"
+    },
+    {
+      "species": "red",
+      "position": [
+        13,
+        -60,
+        19
+      ],
+      "response": "Changed the block at 13, -60, 19"
+    },
+    {
+      "species": "red",
+      "position": [
+        7,
+        -60,
+        7
+      ],
+      "response": "Changed the block at 7, -60, 7"
+    },
+    {
+      "species": "red",
+      "position": [
+        19,
+        -60,
+        7
+      ],
+      "response": "Changed the block at 19, -60, 7"
+    },
+    {
+      "species": "red",
+      "position": [
+        7,
+        -60,
+        19
+      ],
+      "response": "Changed the block at 7, -60, 19"
+    },
+    {
+      "species": "red",
+      "position": [
+        19,
+        -60,
+        19
+      ],
+      "response": "Changed the block at 19, -60, 19"
+    },
+    {
+      "species": "red",
+      "position": [
+        13,
+        -60,
+        1
+      ],
+      "response": "Changed the block at 13, -60, 1"
+    },
+    {
+      "species": "red",
+      "position": [
+        1,
+        -60,
+        13
+      ],
+      "response": "Changed the block at 1, -60, 13"
+    },
+    {
+      "species": "red",
+      "position": [
+        25,
+        -60,
+        13
+      ],
+      "response": "Changed the block at 25, -60, 13"
+    },
+    {
+      "species": "red",
+      "position": [
+        13,
+        -60,
+        25
+      ],
+      "response": "Changed the block at 13, -60, 25"
+    },
+    {
+      "species": "red",
+      "position": [
+        7,
+        -60,
+        1
+      ],
+      "response": "Changed the block at 7, -60, 1"
+    },
+    {
+      "species": "red",
+      "position": [
+        19,
+        -60,
+        1
+      ],
+      "response": "Changed the block at 19, -60, 1"
+    },
+    {
+      "species": "red",
+      "position": [
+        1,
+        -60,
+        7
+      ],
+      "response": "Changed the block at 1, -60, 7"
+    },
+    {
+      "species": "red",
+      "position": [
+        25,
+        -60,
+        7
+      ],
+      "response": "Changed the block at 25, -60, 7"
+    },
+    {
+      "species": "red",
+      "position": [
+        1,
+        -60,
+        19
+      ],
+      "response": "Changed the block at 1, -60, 19"
+    },
+    {
+      "species": "red",
+      "position": [
+        25,
+        -60,
+        19
+      ],
+      "response": "Changed the block at 25, -60, 19"
+    },
+    {
+      "species": "red",
+      "position": [
+        7,
+        -60,
+        25
+      ],
+      "response": "Changed the block at 7, -60, 25"
+    },
+    {
+      "species": "red",
+      "position": [
+        19,
+        -60,
+        25
+      ],
+      "response": "Changed the block at 19, -60, 25"
+    },
+    {
+      "species": "red",
+      "position": [
+        1,
+        -60,
+        1
+      ],
+      "response": "Changed the block at 1, -60, 1"
+    },
+    {
+      "species": "red",
+      "position": [
+        25,
+        -60,
+        1
+      ],
+      "response": "Changed the block at 25, -60, 1"
+    },
+    {
+      "species": "red",
+      "position": [
+        1,
+        -60,
+        25
+      ],
+      "response": "Changed the block at 1, -60, 25"
+    },
+    {
+      "species": "red",
+      "position": [
+        25,
+        -60,
+        25
+      ],
+      "response": "Changed the block at 25, -60, 25"
+    },
+    {
+      "species": "brown",
+      "position": [
+        16,
+        -60,
+        16
+      ],
+      "response": "Changed the block at 16, -60, 16"
+    },
+    {
+      "species": "brown",
+      "position": [
+        16,
+        -60,
+        10
+      ],
+      "response": "Changed the block at 16, -60, 10"
+    },
+    {
+      "species": "brown",
+      "position": [
+        10,
+        -60,
+        16
+      ],
+      "response": "Changed the block at 10, -60, 16"
+    },
+    {
+      "species": "brown",
+      "position": [
+        22,
+        -60,
+        16
+      ],
+      "response": "Changed the block at 22, -60, 16"
+    },
+    {
+      "species": "brown",
+      "position": [
+        16,
+        -60,
+        22
+      ],
+      "response": "Changed the block at 16, -60, 22"
+    },
+    {
+      "species": "brown",
+      "position": [
+        10,
+        -60,
+        10
+      ],
+      "response": "Changed the block at 10, -60, 10"
+    },
+    {
+      "species": "brown",
+      "position": [
+        22,
+        -60,
+        10
+      ],
+      "response": "Changed the block at 22, -60, 10"
+    },
+    {
+      "species": "brown",
+      "position": [
+        10,
+        -60,
+        22
+      ],
+      "response": "Changed the block at 10, -60, 22"
+    },
+    {
+      "species": "brown",
+      "position": [
+        22,
+        -60,
+        22
+      ],
+      "response": "Changed the block at 22, -60, 22"
+    },
+    {
+      "species": "brown",
+      "position": [
+        16,
+        -60,
+        4
+      ],
+      "response": "Changed the block at 16, -60, 4"
+    },
+    {
+      "species": "brown",
+      "position": [
+        4,
+        -60,
+        16
+      ],
+      "response": "Changed the block at 4, -60, 16"
+    },
+    {
+      "species": "brown",
+      "position": [
+        28,
+        -60,
+        16
+      ],
+      "response": "Changed the block at 28, -60, 16"
+    },
+    {
+      "species": "brown",
+      "position": [
+        16,
+        -60,
+        28
+      ],
+      "response": "Changed the block at 16, -60, 28"
+    },
+    {
+      "species": "brown",
+      "position": [
+        10,
+        -60,
+        4
+      ],
+      "response": "Changed the block at 10, -60, 4"
+    },
+    {
+      "species": "brown",
+      "position": [
+        22,
+        -60,
+        4
+      ],
+      "response": "Changed the block at 22, -60, 4"
+    },
+    {
+      "species": "brown",
+      "position": [
+        4,
+        -60,
+        10
+      ],
+      "response": "Changed the block at 4, -60, 10"
+    },
+    {
+      "species": "brown",
+      "position": [
+        28,
+        -60,
+        10
+      ],
+      "response": "Changed the block at 28, -60, 10"
+    },
+    {
+      "species": "brown",
+      "position": [
+        4,
+        -60,
+        22
+      ],
+      "response": "Changed the block at 4, -60, 22"
+    },
+    {
+      "species": "brown",
+      "position": [
+        28,
+        -60,
+        22
+      ],
+      "response": "Changed the block at 28, -60, 22"
+    },
+    {
+      "species": "brown",
+      "position": [
+        10,
+        -60,
+        28
+      ],
+      "response": "Changed the block at 10, -60, 28"
+    },
+    {
+      "species": "brown",
+      "position": [
+        22,
+        -60,
+        28
+      ],
+      "response": "Changed the block at 22, -60, 28"
+    },
+    {
+      "species": "brown",
+      "position": [
+        4,
+        -60,
+        4
+      ],
+      "response": "Changed the block at 4, -60, 4"
+    },
+    {
+      "species": "brown",
+      "position": [
+        28,
+        -60,
+        4
+      ],
+      "response": "Changed the block at 28, -60, 4"
+    },
+    {
+      "species": "brown",
+      "position": [
+        4,
+        -60,
+        28
+      ],
+      "response": "Changed the block at 4, -60, 28"
+    },
+    {
+      "species": "brown",
+      "position": [
+        28,
+        -60,
+        28
+      ],
+      "response": "Changed the block at 28, -60, 28"
+    }
+  ],
+  "end_utc": "2026-12-15T05:09:19.677324Z",
+  "end_gametime": 13463117,
+  "elapsed_gametime": 50001,
+  "overshoot_ticks": 1,
+  "final_red": 46,
+  "final_brown": 41,
+  "final_total": 87,
+  "observed_new_red": 21,
+  "observed_new_brown": 16,
+  "observed_new_total": 37,
+  "count_source": "RCON fill ... air replace red_mushroom + brown_mushroom inside bounded farm",
+  "red_count_response": "Successfully filled 46 block(s)",
+  "brown_count_response": "Successfully filled 41 block(s)",
+  "forceload_removed": true,
+  "logging": {
+    "status": "exported; RCON final block counts remain authoritative because the plugin flushes periodically",
+    "logged_events": 37,
+    "logged_red_events": 21,
+    "logged_brown_events": 16,
+    "logged_unique_targets": 37,
+    "events_csv": "C:\\VS Code\\Minecraft_Mushroom_Propagation_Modelling\\Rcon_hybrid\\hybrid_runs\\hybrid_25R_25B_s6_20261215_042736\\events.csv",
+    "average_tps_between_anchors": 20.000482185981397
+  }
+}
