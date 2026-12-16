@@ -1,22 +1,22 @@
-[11:33:58] [ServerMain/INFO]: [bootstrap] Running Java 21 (Java HotSpot(TM) 64-Bit Server VM 21.0.12.1+1-LTS-4; Oracle Corporation null) on Windows 11 10.0 (amd64)
-[11:33:58] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) for Minecraft 1.21.11
-[11:33:58] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[11:33:59] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
-[11:33:59] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+[11:08:22] [ServerMain/INFO]: [bootstrap] Running Java 21 (Java HotSpot(TM) 64-Bit Server VM 21.0.12.1+1-LTS-4; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[11:08:22] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) for Minecraft 1.21.11
+[11:08:24] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[11:08:25] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[11:08:25] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
  - MushroomLogger (1.0.0)
-[11:34:07] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[11:34:11] [ServerMain/INFO]: Loaded 1470 recipes
-[11:34:11] [ServerMain/INFO]: Loaded 1584 advancements
-[11:34:11] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[11:34:12] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 737.0ms
-[11:34:13] [Server thread/INFO]: Starting minecraft server version 1.21.11
-[11:34:13] [Server thread/INFO]: Loading properties
-[11:34:13] [Server thread/INFO]: This server is running Paper version 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
-[11:34:13] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[11:34:13] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[11:34:13] [Server thread/INFO]: Using 4 threads for Netty based IO
-[11:34:14] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
-[11:34:15] [Server console handler/ERROR]: [TerminalConsole] Failed to read console input
+[11:08:42] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[11:09:06] [ServerMain/INFO]: Loaded 1470 recipes
+[11:09:06] [ServerMain/INFO]: Loaded 1584 advancements
+[11:09:06] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[11:09:08] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 1,278.3ms
+[11:09:10] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[11:09:10] [Server thread/INFO]: Loading properties
+[11:09:11] [Server thread/INFO]: This server is running Paper version 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[11:09:11] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[11:09:11] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:09:11] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:09:13] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
+[11:09:14] [Server console handler/ERROR]: [TerminalConsole] Failed to read console input
 java.io.IOException: The handle is invalid
 	at java.base/java.io.FileInputStream.readBytes(Native Method) ~[?:?]
 	at java.base/java.io.FileInputStream.read(FileInputStream.java:287) ~[?:?]
@@ -50,567 +50,198 @@ java.io.IOException: The handle is invalid
 		at java.base/java.io.BufferedReader.close(BufferedReader.java:621) ~[?:?]
 		at net.minecrell.terminalconsole.SimpleTerminalConsole.readCommands(SimpleTerminalConsole.java:183) ~[terminalconsoleappender-1.3.0.jar:?]
 		... 2 more
-[11:34:15] [Server thread/INFO]: Default game type: CREATIVE
-[11:34:15] [Server thread/INFO]: Generating keypair
-[11:34:15] [Server thread/INFO]: Starting Minecraft server on *:25565
-[11:34:15] [Server thread/INFO]: Paper: Using Java compression from Velocity.
-[11:34:15] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
-[11:34:15] [Server thread/INFO]: [MushroomLogger] Loading server plugin MushroomLogger v1.0.0
-[11:34:15] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[11:34:15] [Server thread/INFO]: Preparing level "world"
-[11:34:16] [Server thread/INFO]: Loading 1292 persistent chunks for world 'minecraft:overworld'...
-[11:34:16] [Server thread/INFO]: Preparing spawn area: 0%
-[11:34:17] [Server thread/INFO]: Preparing spawn area: 0%
-[11:34:17] [Server thread/INFO]: Preparing spawn area: 23%
-[11:34:18] [Server thread/INFO]: Preparing spawn area: 46%
-[11:34:18] [Server thread/INFO]: Prepared spawn area in 1912 ms
-[11:34:18] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
-[11:34:18] [Server thread/INFO]: Prepared spawn area in 10 ms
-[11:34:18] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
-[11:34:18] [Server thread/INFO]: Preparing spawn area: 100%
-[11:34:18] [Server thread/INFO]: Prepared spawn area in 14 ms
-[11:34:18] [Server thread/INFO]: Done preparing level "world" (2.997s)
-[11:34:18] [Server thread/INFO]: [MushroomLogger] Enabling MushroomLogger v1.0.0
-[11:34:18] [Server thread/INFO]: [MushroomLogger] CSV file created: C:\VS Code\Minecraft_Mushroom_Propagation_Modelling\Server\plugins\MushroomLogger\mushroom_spread_20261215_113418.csv
-[11:34:18] [Server thread/INFO]: [MushroomLogger] MushroomLogger enabled. Logging to CSV.
-[11:34:19] [Server thread/INFO]: [spark] Starting background profiler...
-[11:34:19] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
-[11:34:19] [Server thread/INFO]: Starting remote control listener
-[11:34:19] [Server thread/INFO]: Thread RCON Listener started
-[11:34:19] [Server thread/INFO]: RCON running on 0.0.0.0:25575
-[11:34:19] [Server thread/INFO]: Running delayed init tasks
-[11:34:19] [Server thread/INFO]: Done (22.399s)! For help, type "help"
-[11:34:20] [Paper Async Task Handler Thread - 1/WARN]: *** You are running an outdated version of Minecraft, which is 6 release(s) and 1 build(s) behind!
-[11:34:20] [Paper Async Task Handler Thread - 1/WARN]: *** Please update to the latest stable version on https://papermc.io/downloads/paper ***
-[11:34:22] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:34:22] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:34:30] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:34:30] [RCON Client /127.0.0.1 #3/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:34:37] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:34:37] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[11:34:37] [RCON Client /127.0.0.1 #4/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:34:49] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[11:34:49] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 13]
-[11:34:49] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 7]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 13]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 13]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 19]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 7]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 7]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 19]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 19]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 1]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 13]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 13]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 25]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 1]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 1]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 7]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 7]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 19]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 19]
-[11:34:50] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 25]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 25]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 1]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 1]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 25]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 25]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 16]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 10]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 16]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 16]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 22]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 10]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 10]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 22]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 22]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 4]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 16]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 16]
-[11:34:51] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 28]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 4]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 4]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 10]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 10]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 22]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 22]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 28]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 28]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 4]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 4]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 28]
-[11:34:52] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 28]
-[11:34:52] [RCON Client /127.0.0.1 #5/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[11:35:06] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[12:16:32] [Server thread/INFO]: [Rcon: Successfully filled 51 block(s)]
-[12:16:32] [Server thread/INFO]: [Rcon: Successfully filled 41 block(s)]
-[12:16:32] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[12:16:32] [RCON Client /127.0.0.1 #6/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[12:26:59] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[12:26:59] [RCON Client /127.0.0.1 #7/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[12:27:05] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[12:27:05] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[12:27:05] [RCON Client /127.0.0.1 #8/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[12:27:36] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[12:27:36] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 13]
-[12:27:36] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 7]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 13]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 13]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 19]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 7]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 7]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 19]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 19]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 1]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 13]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 13]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 25]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 1]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 1]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 7]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 7]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 19]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 19]
-[12:27:37] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 25]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 25]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 1]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 1]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 25]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 25]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 16]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 10]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 16]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 16]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 22]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 10]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 10]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 22]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 22]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 4]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 16]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 16]
-[12:27:38] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 28]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 4]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 4]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 10]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 10]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 22]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 22]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 28]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 28]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 4]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 4]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 28]
-[12:27:39] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 28]
-[12:27:39] [RCON Client /127.0.0.1 #9/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[12:27:50] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[13:09:19] [Server thread/INFO]: [Rcon: Successfully filled 46 block(s)]
-[13:09:19] [Server thread/INFO]: [Rcon: Successfully filled 41 block(s)]
-[13:09:19] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[13:09:19] [RCON Client /127.0.0.1 #10/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[13:10:46] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[13:10:46] [RCON Client /127.0.0.1 #11/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[13:10:50] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[13:10:50] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[13:10:50] [RCON Client /127.0.0.1 #12/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[13:10:55] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[13:10:55] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 13]
-[13:10:55] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 7]
-[13:10:55] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 13]
-[13:10:55] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 13]
-[13:10:55] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 19]
-[13:10:55] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 7]
-[13:10:55] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 7]
-[13:10:55] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 19]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 19]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 1]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 13]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 13]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 25]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 1]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 1]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 7]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 7]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 19]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 19]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 25]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 25]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 1]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 1]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 25]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 25]
-[13:10:56] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 16]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 10]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 16]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 16]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 22]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 10]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 10]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 22]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 22]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 4]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 16]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 16]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 28]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 4]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 4]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 10]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 10]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 22]
-[13:10:57] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 22]
-[13:10:58] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 28]
-[13:10:58] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 28]
-[13:10:58] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 4]
-[13:10:58] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 4]
-[13:10:58] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 28]
-[13:10:58] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 28]
-[13:10:58] [RCON Client /127.0.0.1 #13/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[13:11:04] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[13:52:38] [Server thread/INFO]: [Rcon: Successfully filled 50 block(s)]
-[13:52:38] [Server thread/INFO]: [Rcon: Successfully filled 46 block(s)]
-[13:52:38] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[13:52:38] [RCON Client /127.0.0.1 #14/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[14:05:04] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[14:05:04] [RCON Client /127.0.0.1 #15/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[14:05:12] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[14:05:12] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[14:05:12] [RCON Client /127.0.0.1 #16/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[14:05:16] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 13]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 7]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 13]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 13]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 19]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 7]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 7]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 19]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 19]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 1]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 13]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 13]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 25]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 1]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 1]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 7]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 7]
-[14:05:17] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 19]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 19]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 25]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 25]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 1]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 1]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 25]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 25]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 16]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 10]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 16]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 16]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 22]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 10]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 10]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 22]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 22]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 4]
-[14:05:18] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 16]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 16]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 28]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 4]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 4]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 10]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 10]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 22]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 22]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 28]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 28]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 4]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 4]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 28]
-[14:05:19] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 28]
-[14:05:19] [RCON Client /127.0.0.1 #17/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[14:05:25] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[16:08:28] [Server thread/INFO]: [Rcon: Successfully filled 44 block(s)]
-[16:08:28] [Server thread/INFO]: [Rcon: Successfully filled 39 block(s)]
-[16:08:28] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[16:08:28] [RCON Client /127.0.0.1 #18/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[16:09:11] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[16:09:11] [RCON Client /127.0.0.1 #19/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[16:09:15] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[16:09:15] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[16:09:15] [RCON Client /127.0.0.1 #20/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[16:09:19] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[16:09:19] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 13]
-[16:09:19] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 7]
-[16:09:19] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 13]
-[16:09:19] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 13]
-[16:09:19] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 19]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 7]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 7]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 19]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 19]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 1]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 13]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 13]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 25]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 1]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 1]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 7]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 7]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 19]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 19]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 25]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 25]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 1]
-[16:09:20] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 1]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 25]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 25]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 16]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 10]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 16]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 16]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 22]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 10]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 10]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 22]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 22]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 4]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 16]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 16]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 28]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 4]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 4]
-[16:09:21] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 10]
-[16:09:22] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 10]
-[16:09:22] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 22]
-[16:09:22] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 22]
-[16:09:22] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 28]
-[16:09:22] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 28]
-[16:09:22] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 4]
-[16:09:22] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 4]
-[16:09:22] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 28]
-[16:09:22] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 28]
-[16:09:22] [RCON Client /127.0.0.1 #21/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[16:09:33] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[16:50:58] [Server thread/INFO]: [Rcon: Successfully filled 34 block(s)]
-[16:50:58] [Server thread/INFO]: [Rcon: Successfully filled 37 block(s)]
-[16:50:58] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[16:50:58] [RCON Client /127.0.0.1 #22/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:00:56] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:00:56] [RCON Client /127.0.0.1 #23/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:01:01] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:01:01] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[17:01:01] [RCON Client /127.0.0.1 #24/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:01:07] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 13]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 7]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 13]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 13]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 19]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 7]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 7]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 19]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 19]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 1]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 13]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 13]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 25]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 1]
-[17:01:07] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 1]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 7]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 7]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 19]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 19]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 25]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 25]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 1]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 1]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 25]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 25]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 16]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 10]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 16]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 16]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 22]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 10]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 10]
-[17:01:08] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 22]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 22]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 4]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 16]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 16]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 28]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 4]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 4]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 10]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 10]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 22]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 22]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 28]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 28]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 4]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 4]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 28]
-[17:01:09] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 28]
-[17:01:09] [RCON Client /127.0.0.1 #25/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[17:01:15] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[17:42:49] [Server thread/INFO]: [Rcon: Successfully filled 37 block(s)]
-[17:42:49] [Server thread/INFO]: [Rcon: Successfully filled 52 block(s)]
-[17:42:49] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[17:42:49] [RCON Client /127.0.0.1 #26/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[18:30:59] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[18:30:59] [RCON Client /127.0.0.1 #27/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[18:31:03] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[18:31:03] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[18:31:03] [RCON Client /127.0.0.1 #28/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[18:31:08] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 13]
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 7]
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 13]
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 13]
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 19]
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 7]
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 7]
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 19]
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 19]
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 1]
-[18:31:08] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 13]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 13]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 25]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 1]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 1]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 7]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 7]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 19]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 19]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 25]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 25]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 1]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 1]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 25]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 25]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 16]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 10]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 16]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 16]
-[18:31:09] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 22]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 10]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 10]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 22]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 22]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 4]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 16]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 16]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 28]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 4]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 4]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 10]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 10]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 22]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 22]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 28]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 28]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 4]
-[18:31:10] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 4]
-[18:31:11] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 28]
-[18:31:11] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 28]
-[18:31:11] [RCON Client /127.0.0.1 #29/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[18:31:15] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[19:43:47] [Server thread/INFO]: [Rcon: Successfully filled 41 block(s)]
-[19:43:47] [Server thread/INFO]: [Rcon: Successfully filled 49 block(s)]
-[19:43:47] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[19:43:47] [RCON Client /127.0.0.1 #30/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[20:26:31] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[20:26:31] [RCON Client /127.0.0.1 #31/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[20:26:35] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[20:26:35] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
-[20:26:35] [RCON Client /127.0.0.1 #32/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[20:26:39] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 13]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 7]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 13]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 13]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 19]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 7]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 7]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 19]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 19]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 1]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 13]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 13]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 25]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 1]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 1]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 7]
-[20:26:39] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 7]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 19]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 19]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 25]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 25]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 1]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 1]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 25]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 25]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 16]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 10]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 16]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 16]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 22]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 10]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 10]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 22]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 22]
-[20:26:40] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 4]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 16]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 16]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 28]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 4]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 4]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 10]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 10]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 22]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 22]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 28]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 28]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 4]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 4]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 28]
-[20:26:41] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 28]
-[20:26:41] [RCON Client /127.0.0.1 #33/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[20:26:47] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
-[22:10:24] [Server thread/INFO]: [Rcon: Successfully filled 47 block(s)]
-[22:10:24] [Server thread/INFO]: [Rcon: Successfully filled 50 block(s)]
-[22:10:24] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
-[22:10:24] [RCON Client /127.0.0.1 #34/INFO]: Thread RCON Client /127.0.0.1 shutting down
-[22:38:42] [Server thread/INFO]: Stopping server
-[22:38:42] [Server thread/INFO]: [MushroomLogger] Disabling MushroomLogger v1.0.0
-[22:38:42] [Server thread/INFO]: [MushroomLogger] MushroomLogger disabled. CSV closed.
-[22:38:42] [Server thread/INFO]: Saving players
-[22:38:43] [Server thread/INFO]: Saving worlds
-[22:38:43] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world' in 0.02s
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
-[22:38:43] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.00s
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
-[22:38:43] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0.00s
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
-[22:38:43] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
-[22:38:43] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[22:38:43] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[22:38:43] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[22:38:43] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[22:38:43] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
-[22:38:43] [Server thread/INFO]: All RegionFile I/O tasks to complete
-[22:38:43] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
-[22:38:43] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+[11:09:14] [Server thread/INFO]: Default game type: CREATIVE
+[11:09:14] [Server thread/INFO]: Generating keypair
+[11:09:14] [Server thread/INFO]: Starting Minecraft server on *:25565
+[11:09:15] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[11:09:15] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[11:09:15] [Server thread/INFO]: [MushroomLogger] Loading server plugin MushroomLogger v1.0.0
+[11:09:15] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:09:15] [Server thread/INFO]: Preparing level "world"
+[11:09:17] [Server thread/INFO]: Loading 1292 persistent chunks for world 'minecraft:overworld'...
+[11:09:17] [Server thread/INFO]: Preparing spawn area: 0%
+[11:09:18] [Server thread/INFO]: Preparing spawn area: 0%
+[11:09:18] [Server thread/INFO]: Preparing spawn area: 0%
+[11:09:19] [Server thread/INFO]: Preparing spawn area: 0%
+[11:09:19] [Server thread/INFO]: Preparing spawn area: 22%
+[11:09:20] [Server thread/INFO]: Preparing spawn area: 51%
+[11:09:20] [Server thread/INFO]: Preparing spawn area: 76%
+[11:09:20] [Server thread/INFO]: Prepared spawn area in 3106 ms
+[11:09:20] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[11:09:20] [Server thread/INFO]: Preparing spawn area: 100%
+[11:09:20] [Server thread/INFO]: Prepared spawn area in 3 ms
+[11:09:20] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[11:09:20] [Server thread/INFO]: Prepared spawn area in 2 ms
+[11:09:20] [Server thread/INFO]: Done preparing level "world" (4.901s)
+[11:09:20] [Server thread/INFO]: [MushroomLogger] Enabling MushroomLogger v1.0.0
+[11:09:20] [Server thread/INFO]: [MushroomLogger] CSV file created: C:\VS Code\Minecraft_Mushroom_Propagation_Modelling\Server\plugins\MushroomLogger\mushroom_spread_20261216_110920.csv
+[11:09:20] [Server thread/INFO]: [MushroomLogger] MushroomLogger enabled. Logging to CSV.
+[11:09:21] [Server thread/INFO]: [spark] Starting background profiler...
+[11:09:21] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[11:09:21] [Server thread/INFO]: Starting remote control listener
+[11:09:21] [Server thread/INFO]: Thread RCON Listener started
+[11:09:21] [Server thread/INFO]: RCON running on 0.0.0.0:25575
+[11:09:21] [Server thread/INFO]: Running delayed init tasks
+[11:09:21] [Server thread/INFO]: Done (60.573s)! For help, type "help"
+[11:09:21] [Paper Async Task Handler Thread - 1/WARN]: *** You are running an outdated version of Minecraft, which is 6 release(s) and 1 build(s) behind!
+[11:09:21] [Paper Async Task Handler Thread - 1/WARN]: *** Please update to the latest stable version on https://papermc.io/downloads/paper ***
+[11:16:55] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[11:16:55] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[11:16:59] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[11:16:59] [RCON Client /127.0.0.1 #3/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[11:17:05] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[11:17:05] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
+[11:17:05] [RCON Client /127.0.0.1 #4/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[11:17:11] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 13]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 7]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 13]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 13]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 19]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 7]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 7]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 19]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 19]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 1]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 13]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 13]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 25]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 1]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 1]
+[11:17:12] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 7]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 7]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 19]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 19]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 25]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 25]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 1]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 1]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 25]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 25]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 16]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 10]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 16]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 16]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 22]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 10]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 10]
+[11:17:13] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 22]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 22]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 4]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 16]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 16]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 28]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 4]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 4]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 10]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 10]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 22]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 22]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 28]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 28]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 4]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 4]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 28]
+[11:17:14] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 28]
+[11:17:14] [RCON Client /127.0.0.1 #5/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[11:17:21] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[11:58:58] [Server thread/INFO]: [Rcon: Successfully filled 44 block(s)]
+[11:58:58] [Server thread/INFO]: [Rcon: Successfully filled 55 block(s)]
+[11:58:58] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
+[11:58:58] [RCON Client /127.0.0.1 #6/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[12:28:37] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[12:28:37] [RCON Client /127.0.0.1 #7/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[12:28:40] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[12:28:40] [Server thread/INFO]: [Rcon: Marked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] to be force loaded]
+[12:28:40] [RCON Client /127.0.0.1 #8/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[12:28:46] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[12:28:46] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 13]
+[12:28:46] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 7]
+[12:28:46] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 13]
+[12:28:46] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 13]
+[12:28:46] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 19]
+[12:28:46] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 7]
+[12:28:46] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 7]
+[12:28:46] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 19]
+[12:28:46] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 19]
+[12:28:46] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 1]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 13]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 13]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 13, -60, 25]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 1]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 1]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 7]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 7]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 19]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 19]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 7, -60, 25]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 19, -60, 25]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 1]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 1]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 1, -60, 25]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 25, -60, 25]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 16]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 10]
+[12:28:47] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 16]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 16]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 22]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 10]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 10]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 22]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 22]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 4]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 16]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 16]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 16, -60, 28]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 4]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 4]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 10]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 10]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 22]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 22]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 10, -60, 28]
+[12:28:48] [Server thread/INFO]: [Rcon: Changed the block at 22, -60, 28]
+[12:28:49] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 4]
+[12:28:49] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 4]
+[12:28:49] [Server thread/INFO]: [Rcon: Changed the block at 4, -60, 28]
+[12:28:49] [Server thread/INFO]: [Rcon: Changed the block at 28, -60, 28]
+[12:28:49] [RCON Client /127.0.0.1 #9/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[12:29:08] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[13:10:29] [Server thread/INFO]: [Rcon: Successfully filled 53 block(s)]
+[13:10:29] [Server thread/INFO]: [Rcon: Successfully filled 43 block(s)]
+[13:10:29] [Server thread/INFO]: [Rcon: Unmarked 9 chunks in minecraft:overworld from [-1, -1] to [1, 1] for force loading]
+[13:10:29] [RCON Client /127.0.0.1 #10/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[13:43:02] [Server thread/INFO]: Stopping server
+[13:43:02] [Server thread/INFO]: [MushroomLogger] Disabling MushroomLogger v1.0.0
+[13:43:02] [Server thread/INFO]: [MushroomLogger] MushroomLogger disabled. CSV closed.
+[13:43:02] [Server thread/INFO]: Saving players
+[13:43:02] [Server thread/INFO]: Saving worlds
+[13:43:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world' in 0.01s
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[13:43:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.00s
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[13:43:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0.00s
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[13:43:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[13:43:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[13:43:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[13:43:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[13:43:02] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[13:43:02] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[13:43:02] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[13:43:02] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[13:43:02] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
