@@ -1,0 +1,3 @@
+design,source,mean_final_total,sd_final_total,mean_final_red,mean_final_brown,mean_new_total,new_per_seed,obj_c05,welch_t_vs_model,p_vs_model
+"(25R+25B, s=6)",Empirical Server (n=8),88.125,8.288330867637256,43.75,44.375,38.125,0.7625,12.710583456618137,-0.20382556568739843,0.8384898136770178
+"(25R+25B, s=6)",Hybrid 3D Model (n=200),88.73,6.682843856476841,44.365,44.365,38.730000000000004,0.7746000000000001,13.395857807176155,,
