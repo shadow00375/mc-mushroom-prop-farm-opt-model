@@ -155,21 +155,36 @@ python Rcon_hybrid/optimised.py --preset best
 
 ## Setup and dependencies
 
-Open `Workspace.code-workspace` from the Desktop, then open [2310.ipynb](2310.ipynb) in `D:/Github/Minecraft_Mushroom_Propagation_Modelling` using your Python `.venv` kernel. Core simulation and search helpers live in [mushroom_sim.py](mushroom_sim.py) so each notebook cell stays short and easy to read.
+### 1. Clone the repository
 
-### Python dependencies
-
-**For the notebook and simulator (`2310.ipynb` + `mushroom_sim.py`):**
-
-```powershell
-python -m pip install numpy pandas matplotlib seaborn scipy scikit-learn
+```bash
+git clone https://github.com/shadow00375/Minecraft_Mushroom_Propagation_Modelling.git
+cd Minecraft_Mushroom_Propagation_Modelling
 ```
 
-**Additional package for live Minecraft server scripts (`Rcon_opti/`, `Rcon_hybrid/`, `RCON/`):**
+### 2. Install Python dependencies
 
-```powershell
+Using a virtual environment (Python 3.10+) is recommended:
+
+```bash
+python -m venv .venv
+# Windows (PowerShell):
+.venv\Scripts\Activate.ps1
+# macOS / Linux:
+# source .venv/bin/activate
+
+python -m pip install numpy pandas matplotlib seaborn scipy scikit-learn ipykernel
+```
+
+If you also want to run the live Minecraft server automation scripts (`Rcon_opti/`, `Rcon_hybrid/`, `RCON/`):
+
+```bash
 python -m pip install mcrcon
 ```
+
+### 3. Run the notebook
+
+Open [2310.ipynb](2310.ipynb) in VS Code, JupyterLab, or Jupyter Notebook with the repository root as the working directory, select your Python environment, and run the cells from top to bottom. Core simulation and optimisation helpers live in [mushroom_sim.py](mushroom_sim.py) so each notebook cell stays short and easy to read.
 
 ---
 
