@@ -106,7 +106,20 @@ Because vanilla Minecraft's `9×9×3` density cap (`< 5`) counts **only same-typ
 | Single `(25, 6)` *(reference)* | 25 | 45.26 | 20.26 | 0.810 | 7.517 | 20.017 |
 | Single `(36, 5)` *(reference)* | 36 | 61.62 | 25.62 | 0.712 | 7.376 | 25.376 |
 
-Interleaving red and brown nearly doubles farm output on the exact same `31×31` footprint (+81% on the `c = 0.5` objective with `(25+25, s=6)`, and +88% raw net harvest with `(36+36, s=5)`). Diagnostics are saved to `stochastic_outputs/hybrid_dual_species.png` and `stochastic_outputs/hybrid_dual_species_validation.csv`.
+Interleaving red and brown nearly doubles farm output on the exact same `31×31` footprint (+78% on the `c = 0.5` objective with `(25+25, s=6)`, and +88% raw net harvest with `(36+36, s=5)`).
+
+#### Out-of-sample live server validation (`Preset Best`: `25R + 25B, s = 6`, `n = 8` runs)
+
+Eight isolated `50,000`-tick server replicates were run using [Rcon_hybrid/](Rcon_hybrid/README.md) (`305` new mushrooms, `305/305` logged in-bounds in `mushroom_spread_20261215_113418.csv`) to test the hybrid model out-of-sample:
+
+| Metric | **Empirical Server (`n = 8`)** | **Hybrid 3D Model (`n = 200`)** | Agreement |
+|---|---:|---:|---|
+| **Final Total (`R + B`)** | **88.12** (SD 8.29, 95% CI `[82.38, 93.87]`) | **88.73** (SD 6.68) | Diff `-0.61` (`t = -0.20`, **`p = 0.84`**) |
+| **Net New Total** | **38.12** (Red `18.75`, Brown `19.38`) | **38.73** | Red vs Brown symmetry `p = 0.83` |
+| **Yield per Seed (`new / 50`)** | **0.762** | **0.775** | Confirms ~4–5% non-air cross-species blocking |
+| **Objective (`c = 0.5, ρ = 0.05`)** | **12.711** | **13.396** | **+87%** more new yield than `(24, 6)` (`20.35`) |
+
+Diagnostics and tables are saved to `stochastic_outputs/hybrid_dual_species.png`, `stochastic_outputs/hybrid_dual_species_validation.csv`, and `stochastic_outputs/hybrid_empirical_validation.csv`.
 
 The original [RCON/optimised.py](RCON/optimised.py) script maps simulation cell `(0, 0)` to world origin `(0, -60, 0)` by default and places red mushrooms at the resulting positions. It only places the initial layout; it does not guarantee the simulated harvest.
 

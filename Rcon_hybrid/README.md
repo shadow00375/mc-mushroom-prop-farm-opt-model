@@ -46,3 +46,10 @@ Rcon_hybrid/hybrid_runs/<run_id>/manifest.json
 Rcon_hybrid/hybrid_runs/<run_id>/events.csv
 Rcon_hybrid/hybrid_runs/summary.csv
 ```
+
+## Live Server Verification (`Preset Best`, `n = 8` replicates)
+
+Eight completed `50,000`-tick runs in `hybrid_runs/Preset Best/summary.csv` confirmed the Section 5 prediction out-of-sample:
+- **Empirical final total**: **88.12** (SD 8.29, Red `43.75` + Brown `44.38`, `305/305` logger events in-bounds) vs. **88.73** predicted (`Welch t = -0.20`, **`p = 0.84`**).
+- **Red vs. Brown symmetry**: `+18.75` vs. `+19.38` new mushrooms (`p = 0.83`).
+- **Real-world gain**: `+38.12` net new mushrooms (**+87%** over single-species `(24, 6)` and **+75%** over `(31, 6)` on the exact same `31×31` farm).
