@@ -2,14 +2,27 @@
   "stats": {
     "minecraft:custom": {
       "minecraft:sprint_one_cm": 2162,
-      "minecraft:time_since_rest": 19245,
-      "minecraft:walk_one_cm": 3029,
-      "minecraft:total_world_time": 19245,
-      "minecraft:leave_game": 1,
-      "minecraft:fly_one_cm": 7739,
-      "minecraft:play_time": 19245,
-      "minecraft:jump": 3,
-      "minecraft:time_since_death": 19245
+      "minecraft:time_since_rest": 29741,
+      "minecraft:walk_one_cm": 10246,
+      "minecraft:total_world_time": 29741,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 18106,
+      "minecraft:sneak_time": 49,
+      "minecraft:play_time": 29741,
+      "minecraft:jump": 6,
+      "minecraft:time_since_death": 29741,
+      "minecraft:drop": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:stone_button": 1,
+      "minecraft:spruce_door": 1
+    },
+    "minecraft:used": {
+      "minecraft:stone_button": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:spruce_door": 1,
+      "minecraft:stone_button": 1
     }
   },
   "DataVersion": 4671
