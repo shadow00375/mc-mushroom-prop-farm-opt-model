@@ -161,8 +161,8 @@ python Rcon_hybrid/optimised.py --preset best
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/shadow00375/Minecraft_Mushroom_Propagation_Modelling.git
-cd Minecraft_Mushroom_Propagation_Modelling
+git clone https://github.com/shadow00375/mc-mushroom-prop-farm-opt-model.git
+cd mc-mushroom-prop-farm-opt-model
 ```
 
 ### 2. Install Python dependencies
