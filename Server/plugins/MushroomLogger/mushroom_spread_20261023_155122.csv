@@ -1,2 +1,0 @@
-run_id,timestamp,world,randomTickSpeed,srcX,srcY,srcZ,tgtX,tgtY,tgtZ,type,lightLevel,nearbyMushrooms
-20261023_155122,2026-10-23T07:51:48.691Z,world,3,150,-60,100,147,-60,98,RED_MUSHROOM,15,1
