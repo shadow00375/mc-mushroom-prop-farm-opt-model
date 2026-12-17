@@ -1,18 +1,26 @@
 {
   "stats": {
+    "minecraft:picked_up": {
+      "minecraft:stone_button": 1
+    },
     "minecraft:custom": {
-      "minecraft:sprint_one_cm": 408,
-      "minecraft:time_since_rest": 6955,
-      "minecraft:walk_one_cm": 5733,
-      "minecraft:total_world_time": 6955,
-      "minecraft:leave_game": 1,
-      "minecraft:fly_one_cm": 38285,
-      "minecraft:sneak_time": 43,
-      "minecraft:play_time": 6955,
-      "minecraft:jump": 5,
-      "minecraft:time_since_death": 6955
+      "minecraft:sprint_one_cm": 11831,
+      "minecraft:time_since_rest": 72723,
+      "minecraft:walk_one_cm": 60318,
+      "minecraft:total_world_time": 72723,
+      "minecraft:leave_game": 3,
+      "minecraft:fly_one_cm": 244081,
+      "minecraft:crouch_one_cm": 17338,
+      "minecraft:sneak_time": 7931,
+      "minecraft:play_time": 72723,
+      "minecraft:jump": 308,
+      "minecraft:time_since_death": 72723
     },
     "minecraft:used": {
+      "minecraft:glass": 1,
+      "minecraft:red_mushroom": 9,
+      "minecraft:oak_planks": 17,
+      "minecraft:podzol": 67,
       "minecraft:chiseled_stone_bricks": 1
     }
   },
