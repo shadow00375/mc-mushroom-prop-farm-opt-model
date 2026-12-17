@@ -1,4 +1,4 @@
-# Minecraft Mushroom Propagation Modelling
+# Minecraft Mushroom Propagation & Farming Optimization Model
 
 A data-driven study to find the **best way to plant mushrooms on a flat `31×31` Minecraft farm** over `50,000` game ticks (about 42 minutes at normal speed). It combines a fast computer simulation ([mushroom_sim.py](mushroom_sim.py)), smart layout search, and **54 real tests on a live Paper Minecraft server** (`1,274` logged mushroom spreads).
 
