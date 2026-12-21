@@ -119,9 +119,7 @@ Instead of stepping through every empty tick one by one, [mushroom_sim.py](mushr
 [2310.ipynb](2310.ipynb) uses **Gaussian-process Bayesian optimisation** (`scikit-learn` + `scipy`) to find the best `(count, spacing)` layout without brute-forcing every combination:
 
 - **What we optimise**: 
-```math
-\text{Average new mushrooms} - c \times (\text{Starters}) - \rho \times (\text{Variability})
-```
+\(\text{Average new mushrooms} - c \times (\text{Starters}) - \rho \times (\text{Variability})\)
 - **Smart map**: A Matérn 5/2 Gaussian process predicts both the expected score and the uncertainty for every untested layout.
 - **Picking the next test**: Expected Improvement picks whichever untested layout has the best chance of beating our current record.
 - **Fair final check**: The top candidates are re-run on `200` brand-new random seeds so a lucky simulation run cannot skew the recommendation.
