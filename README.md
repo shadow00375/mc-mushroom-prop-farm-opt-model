@@ -124,6 +124,7 @@ $$
 $$
 \text{Average new mushrooms} - c \times (\text{Starters}) - \rho \times (\text{Variability})
 $$
+
 - **Smart map**: A Matérn 5/2 Gaussian process predicts both the expected score and the uncertainty for every untested layout.
 - **Picking the next test**: Expected Improvement picks whichever untested layout has the best chance of beating our current record.
 - **Fair final check**: The top candidates are re-run on `200` brand-new random seeds so a lucky simulation run cannot skew the recommendation.
