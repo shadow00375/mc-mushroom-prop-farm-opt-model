@@ -105,9 +105,10 @@ Instead of stepping through every empty tick one by one, [mushroom_sim.py](mushr
 1. Find all mushrooms that currently have fewer than 5 **same-colour** mushrooms in their `9×9` box.
 2. Each eligible mushroom attempts to spread at rate:
 
-```math
+$$
 \lambda = \frac{\texttt{randomTickSpeed}\times 0.04}{4096}\quad \text{attempts per tick}
-```
+$$
+
 3. Sample the waiting time to the next attempt, pick one eligible mushroom at random, and run the 4-step vanilla 3D random walk (`dx, dz ∈ {-1, 0, +1}`, `dy = nextInt(2) - nextInt(2)`).
 4. On a flat floor, only `dy = 0` cells that are inside the farm and empty air (`grid[x, z] == 0`) are accepted. In mixed farms, red and brown track separate `9×9` crowding counts while still blocking each other as non-air blocks.
 5. Repeat until `50,000` ticks pass or every mushroom reaches its crowding limit.
@@ -119,7 +120,10 @@ Instead of stepping through every empty tick one by one, [mushroom_sim.py](mushr
 [2310.ipynb](2310.ipynb) uses **Gaussian-process Bayesian optimisation** (`scikit-learn` + `scipy`) to find the best `(count, spacing)` layout without brute-forcing every combination:
 
 - **What we optimise**: 
-\(\text{Average new mushrooms} - c \times (\text{Starters}) - \rho \times (\text{Variability})\)
+
+$$
+\text{Average new mushrooms} - c \times (\text{Starters}) - \rho \times (\text{Variability})
+$$
 - **Smart map**: A Matérn 5/2 Gaussian process predicts both the expected score and the uncertainty for every untested layout.
 - **Picking the next test**: Expected Improvement picks whichever untested layout has the best chance of beating our current record.
 - **Fair final check**: The top candidates are re-run on `200` brand-new random seeds so a lucky simulation run cannot skew the recommendation.
