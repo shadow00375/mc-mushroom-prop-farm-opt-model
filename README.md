@@ -105,9 +105,11 @@ Instead of stepping through every empty tick one by one, [mushroom_sim.py](mushr
 1. Find all mushrooms that currently have fewer than 5 **same-colour** mushrooms in their `9×9` box.
 2. Each eligible mushroom attempts to spread at rate:
 
-$$
-\lambda = \frac{\texttt{randomTickSpeed}\times 0.04}{4096}\quad \text{attempts per tick}
-$$
+
+```math
+\lambda = \frac{\text{randomTickSpeed}\times 0.04}{4096}\quad \text{attempts per tick}
+```
+
 
 3. Sample the waiting time to the next attempt, pick one eligible mushroom at random, and run the 4-step vanilla 3D random walk (`dx, dz ∈ {-1, 0, +1}`, `dy = nextInt(2) - nextInt(2)`).
 4. On a flat floor, only `dy = 0` cells that are inside the farm and empty air (`grid[x, z] == 0`) are accepted. In mixed farms, red and brown track separate `9×9` crowding counts while still blocking each other as non-air blocks.
