@@ -205,3 +205,9 @@ Open [2310.ipynb](2310.ipynb) in VS Code, JupyterLab, or Jupyter Notebook with t
 - The simulator models a flat, single-level rectangular farm (mycelium/podzol/nylium or light `≤ 12`). Building stepped/sloped farms is not modelled as it is unrealistic in normal gameplay.
 - Chunks are assumed to stay loaded at a steady `randomTickSpeed` (enforced in our live server tests using `forceload` and exact in-game `gametime` polling).
 - The starter-mushroom cost (`c`) and variability penalty (`ρ`) are preference weights rather than Minecraft constants; Section 4 of [2310.ipynb](2310.ipynb) shows how the best layout changes across `c ∈ {0.0, 0.25, 0.5, 1.0}`.
+
+---
+
+## License
+
+This project's code, notebook, plugin source, and scripts are released under the [MIT License](LICENSE) — Copyright (c) 2026 YUNG Ho Yin and FU Hui Yee. Third-party Minecraft/Paper server binaries in `Server/` remain subject to their respective licenses.
