@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Non-redistributable Mojang / Paper / third-party server binaries & libraries
+Server/paper-*.jar
+Server/versions/
+Server/libraries/
+Server/cache/
+Server/plugins/.paper-remapped/
+Server/plugins/spark/
+Server/plugins/bStats/

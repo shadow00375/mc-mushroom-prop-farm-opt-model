@@ -210,4 +210,6 @@ Open [2310.ipynb](2310.ipynb) in VS Code, JupyterLab, or Jupyter Notebook with t
 
 ## License
 
-This project's code, notebook, plugin source, and scripts are released under the [MIT License](LICENSE) — Copyright (c) 2026 YUNG Ho Yin and FU Hui Yee. Third-party Minecraft/Paper server binaries in `Server/` remain subject to their respective licenses.
+This project's code, notebook, plugin source, scripts, and logged CSV datasets are released under the [MIT License](LICENSE) — Copyright (c) 2026 YUNG Ho Yin and FU Hui Yee. No Minecraft or Paper server binaries are distributed in this repository.
+
+> *NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.*
